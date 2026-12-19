@@ -1,0 +1,32 @@
+# Evidence register / Bizonyítéknyilvántartás
+
+Baseline 2026-12-19. Values from older records are not fresh measurements. Raw historical photographs, instrument logs, and original SPI binaries were not re-examined during this hardware baseline. The former repository is read-only prior work; its README and source list were fetched from GitHub.
+
+| ID | Evidence and provenance / Adat és forrás | Class / osztály | Interpretation and limitation / értelmezés |
+|---|---|---|---|
+| E01 | D3313-E1/E1x, AMD GX-424CC; original R1.10.0 reported Oct 17/19/22; prior public project S01 | REPORTED + DOCUMENTED-PRIOR | identity established at family level; exact PCB revision open |
+| E02 | Fujitsu D3313-E nominal 19 V ±10%, 2015 manual S02 | OFFICIAL | no blanket permission for 12 V input from S variant |
+| E03 | two equal 8,388,608-byte acquisitions; preserved SHA-256 7e138da4b68fb7c86dbd841631d6d60937af2ea109297a51476610c8f01e3603, S01 §§5–6 | DOCUMENTED-PRIOR | not recalculated here; not the current chip contents |
+| E04 | R1.16.0 official comparison ROM SHA-256 1e51b1392a291cec24575170f5527fe541048463366d2fa541e90a93ea371f59; 127/128 64 KiB blocks match; 0x440000–0x44FFFF differs; S01 §§7–10 | DOCUMENTED-PRIOR | structural match does not prove electrical operation |
+| E05 | recovery media and J5–6; long-long-short-short; POST, Debian boot returned, S01 §§13–15; Oct 23 historical summary | DOCUMENTED-PRIOR | exact first-success timestamp not settled; not evidence of present state |
+| E06 | generic OEM MAC field all FF, runtime MAC anomaly, Realtek tools found no usable EEPROM, eFuse write count 0, S01 §§16–25 | DOCUMENTED-PRIOR | specimen-specific; no eFuse write performed |
+| E07 | verified selective OEM 64 KiB restore and original LAN identity returned, S01 §§26–32 | DOCUMENTED-PRIOR | successful experiment in former phase, not universal |
+| E08 | Oct 16–29 reports: repaste, short-lived operation/shutdown, blue LED pulsing and faint repeated sound, no POST; displaced backplate/rubbing/pressure mentioned Oct 24 | REPORTED + RECOLLECTION | chronology reconstructed; mechanical causation not proved |
+| E09 | adapter unloaded 19.33 V; earlier 5 V USB; later input resistance 1.04 kΩ (Dec 19 summary S12) | RECOLLECTION | condition, probes and instrument raw data unavailable, not proof of load behavior |
+| E10 | Oct 29 historical assistant summary: brown part near mounting hole, estimated 1210, warming; reported post-removal start; pad/housing 0.01–0.02 Ω vs other OL; Dec 19 report instead 0.1 kΩ = 100 Ω and other OL; housing–hole 0.08 Ω | RECOLLECTION, CONFLICT | do not merge discrepant readings; part role, value, exact pad and ground unverified; instrument mode mismatch possible |
+| E11 | Nov 5 user report: pads A=0 V, B=18.77/19.21 V; rail did not collapse during repeated sound | REPORTED | indicates likely input-side circuit, not proof of part function or entire power supply health; reconcile with photo |
+| E12 | unresolved 4R7 coil access; historical later shutdown while heatsink felt hot; no quantified temperature | RECOLLECTION | inductance marking alone does not identify a rail |
+| E13 | D3313-S TechNotes p38 12 V intermediate, 5 V/3.3 V/core; p63 sensors; S04 | RELATED | not schematic for E1 |
+| E14 | RT8179A identified on D3313-S4 by GECID; Richtek datasheet S05/S06 | RELATED + OFFICIAL (IC only) | confirm actual E1 part marking before use |
+| E15 | NCT5571D mentioned for D3313 family S09/S10 | RELATED | no verified E1 installation or full trustworthy pinout |
+| E16 | exact boardview, schematic or documented same-fault component repair not found in initial multilingual search | OPEN | not claim of nonexistence |
+| E17 | S920 E1 photo gallery and parts catalog listing E100 in both S920 and S930, S03/S11 | SECONDARY | exact PCB revision and readable component markings remain unverified |
+| E18 | 16 GB mSATA recognition issue persists in former project, S01 §34 | DOCUMENTED-PRIOR | separate fault until causally connected |
+
+## Earlier repo provenance (Git blob identifiers, not commit SHAs)
+
+English README: 60a20f3b44a69ec3f23126fad1d8364ab68bdacc; Hungarian README: fb1435504f8288a8ee9130519da44b446bf169ff; SOURCES.md: cdd9a4449714ab40a16374ccb3081bfe11d66534. Read-only retrieval recorded on 2026-12-19; no earlier repo alteration. Blob SHAs establish exactly which documents were examined, not that every claim in them was independently reproduced.
+
+## Correction policy
+
+The 19 December initial diagnostic summary omitted the 5 November direct historical report; the current baseline integrates it without overwriting the older chronology. The earlier conclusion that the 19 V source was wholly “fine” is narrowed to the reported point during the reported interval. Likewise, a successful start after part removal does not identify a faulty capacitor. Full repair is not established.

@@ -1,0 +1,5 @@
+# Contributing / Hozzájárulás
+
+We welcome well-supported repair reports, photos with identifiable component markings, manufacturer references and board-revision comparisons. Use an Issue rather than proposing a blind replacement. Please include model, PCB revision, symptom, power state, instrument and settings, precise point/reference ground, raw reading, interpretation and limitations. Never publish your own secrets or proprietary documents without permission. Do not dismantle a working computer just to provide evidence. Photograph labels with serial/MAC redacted, preserve originals privately. No raw personalized firmware dumps.
+
+Szívesen fogadunk fényképeket, forrásokat és tapasztalatokat. Kérjük a pontos alaplaprevíziót, a tünetet, a mérési körülményeket, a mérőpontot és a nyers értéket. Sikeres javítás esetén ismertessük, milyen ellenőrzés bizonyította a helyreállítást. A feltételezést ne jelentsük tényként. A működő példányokat ne kockáztassuk. A projekt független, nem hivatalos Fujitsu szervizutasítás.

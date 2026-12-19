@@ -19,6 +19,7 @@ The earlier, separate [BIOS recovery and firmware analysis project](https://gith
 - [Measurement protocols](docs/MEASUREMENT_PROTOCOLS.md) — staged, non-destructive tests and stop gates.
 - [Documentation standard](DOCUMENTATION_STANDARD.md) — how to write each self-contained research entry.
 - [Contribution guide](CONTRIBUTING.md) — useful reports, photographs, board revision evidence, and privacy.
+- [Initial diagnostic report (Hungarian archive)](archive/2026-12-19_initial_diagnostic_report.hu.md) — superseded where later historical evidence is documented.
 - [Change log](CHANGELOG.md) — baseline and subsequent revisions.
 
 ## Core findings and limits
@@ -30,3 +31,5 @@ The D3313-E1 is a member of the D3313 family. Some S920 units use the same repor
 Only the already-faulty board is within scope. Operational computers must not be dismantled, measured, or cannibalized for comparison. No blind voltage injection, jumper bridging, reflow, unexplained component replacement or powering a board with unresolved missing components. The project is not a manufacturer-approved service procedure. Do not upload machine-specific firmware, credentials, MAC addresses, serial numbers, or identifiable photographs. External manufacturer documents are linked, not redistributed.
 
 Independent observations and corrections are welcome through Issues. Please include a board revision and explain how a result was obtained, rather than submitting an unsupported diagnosis. The baseline intentionally records open questions and negative results.
+
+The new repository's license is pending the owner's selection; the prior BIOS project's license is unchanged.

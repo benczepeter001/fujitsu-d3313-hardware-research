@@ -1,6 +1,16 @@
 # Evidence register / Bizonyítéknyilvántartás
 
 
+## [2026-12-20 · HW-023](research/HW-023/D3313-HW-023.md)
+
+E39 · HW-007 P3 → P2, 10 landmarks, 25.6 px residual, HW-022 readings / mérések · OBS + HYP
+
+HW-023 · A régi A/B hely az X01 környezetébe esik. Az oldalág és a közös tápút hibája eltérő. A padkárosodás és a hibás alkatrész nem igazolt.
+
+HW-023 · Historical A/B maps near X01. A bypass spur differs from a shared feed. Neither pad damage nor a failed device is established.
+
+
+
 ## 2026-12-20 · [HW-021](research/HW-021/D3313-HW-021-BOM.md)
 
 E38 · HW-013 (Maxwell MX-25304) + HW-007, HW-014–020 · OBS / HYP · No new experiment / Új kísérlet nélkül

@@ -1,0 +1,672 @@
+model,assumptions,value,unit,secondary,limitation
+input_bank,Vin=12 V; Vo=1.2 V; f=300 kHz; I=3 A; Ceff=0.1 uF,9,V_pp,Irms=0.9 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=1.2 V; f=300 kHz; I=3 A; Ceff=1 uF,0.9,V_pp,Irms=0.9 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=1.2 V; f=300 kHz; I=3 A; Ceff=4.7 uF,0.191489362,V_pp,Irms=0.9 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=1.2 V; f=300 kHz; I=3 A; Ceff=10 uF,0.09,V_pp,Irms=0.9 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=1.2 V; f=300 kHz; I=3 A; Ceff=22 uF,0.0409090909,V_pp,Irms=0.9 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=1.2 V; f=300 kHz; I=10 A; Ceff=0.1 uF,30,V_pp,Irms=3 A,"ideal ripple; >Vin is model breakdown, not prediction"
+input_bank,Vin=12 V; Vo=1.2 V; f=300 kHz; I=10 A; Ceff=1 uF,3,V_pp,Irms=3 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=1.2 V; f=300 kHz; I=10 A; Ceff=4.7 uF,0.638297872,V_pp,Irms=3 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=1.2 V; f=300 kHz; I=10 A; Ceff=10 uF,0.3,V_pp,Irms=3 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=1.2 V; f=300 kHz; I=10 A; Ceff=22 uF,0.136363636,V_pp,Irms=3 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=1.2 V; f=500 kHz; I=3 A; Ceff=0.1 uF,5.4,V_pp,Irms=0.9 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=1.2 V; f=500 kHz; I=3 A; Ceff=1 uF,0.54,V_pp,Irms=0.9 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=1.2 V; f=500 kHz; I=3 A; Ceff=4.7 uF,0.114893617,V_pp,Irms=0.9 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=1.2 V; f=500 kHz; I=3 A; Ceff=10 uF,0.054,V_pp,Irms=0.9 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=1.2 V; f=500 kHz; I=3 A; Ceff=22 uF,0.0245454545,V_pp,Irms=0.9 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=1.2 V; f=500 kHz; I=10 A; Ceff=0.1 uF,18,V_pp,Irms=3 A,"ideal ripple; >Vin is model breakdown, not prediction"
+input_bank,Vin=12 V; Vo=1.2 V; f=500 kHz; I=10 A; Ceff=1 uF,1.8,V_pp,Irms=3 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=1.2 V; f=500 kHz; I=10 A; Ceff=4.7 uF,0.382978723,V_pp,Irms=3 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=1.2 V; f=500 kHz; I=10 A; Ceff=10 uF,0.18,V_pp,Irms=3 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=1.2 V; f=500 kHz; I=10 A; Ceff=22 uF,0.0818181818,V_pp,Irms=3 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=1.2 V; f=600 kHz; I=3 A; Ceff=0.1 uF,4.5,V_pp,Irms=0.9 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=1.2 V; f=600 kHz; I=3 A; Ceff=1 uF,0.45,V_pp,Irms=0.9 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=1.2 V; f=600 kHz; I=3 A; Ceff=4.7 uF,0.0957446809,V_pp,Irms=0.9 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=1.2 V; f=600 kHz; I=3 A; Ceff=10 uF,0.045,V_pp,Irms=0.9 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=1.2 V; f=600 kHz; I=3 A; Ceff=22 uF,0.0204545455,V_pp,Irms=0.9 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=1.2 V; f=600 kHz; I=10 A; Ceff=0.1 uF,15,V_pp,Irms=3 A,"ideal ripple; >Vin is model breakdown, not prediction"
+input_bank,Vin=12 V; Vo=1.2 V; f=600 kHz; I=10 A; Ceff=1 uF,1.5,V_pp,Irms=3 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=1.2 V; f=600 kHz; I=10 A; Ceff=4.7 uF,0.319148936,V_pp,Irms=3 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=1.2 V; f=600 kHz; I=10 A; Ceff=10 uF,0.15,V_pp,Irms=3 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=1.2 V; f=600 kHz; I=10 A; Ceff=22 uF,0.0681818182,V_pp,Irms=3 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=3.3 V; f=300 kHz; I=3 A; Ceff=0.1 uF,19.9375,V_pp,Irms=1.3395 A,"ideal ripple; >Vin is model breakdown, not prediction"
+input_bank,Vin=12 V; Vo=3.3 V; f=300 kHz; I=3 A; Ceff=1 uF,1.99375,V_pp,Irms=1.3395 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=3.3 V; f=300 kHz; I=3 A; Ceff=4.7 uF,0.424202128,V_pp,Irms=1.3395 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=3.3 V; f=300 kHz; I=3 A; Ceff=10 uF,0.199375,V_pp,Irms=1.3395 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=3.3 V; f=300 kHz; I=3 A; Ceff=22 uF,0.090625,V_pp,Irms=1.3395 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=3.3 V; f=300 kHz; I=10 A; Ceff=0.1 uF,66.4583333,V_pp,Irms=4.4651 A,"ideal ripple; >Vin is model breakdown, not prediction"
+input_bank,Vin=12 V; Vo=3.3 V; f=300 kHz; I=10 A; Ceff=1 uF,6.64583333,V_pp,Irms=4.4651 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=3.3 V; f=300 kHz; I=10 A; Ceff=4.7 uF,1.41400709,V_pp,Irms=4.4651 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=3.3 V; f=300 kHz; I=10 A; Ceff=10 uF,0.664583333,V_pp,Irms=4.4651 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=3.3 V; f=300 kHz; I=10 A; Ceff=22 uF,0.302083333,V_pp,Irms=4.4651 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=3.3 V; f=500 kHz; I=3 A; Ceff=0.1 uF,11.9625,V_pp,Irms=1.3395 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=3.3 V; f=500 kHz; I=3 A; Ceff=1 uF,1.19625,V_pp,Irms=1.3395 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=3.3 V; f=500 kHz; I=3 A; Ceff=4.7 uF,0.254521277,V_pp,Irms=1.3395 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=3.3 V; f=500 kHz; I=3 A; Ceff=10 uF,0.119625,V_pp,Irms=1.3395 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=3.3 V; f=500 kHz; I=3 A; Ceff=22 uF,0.054375,V_pp,Irms=1.3395 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=3.3 V; f=500 kHz; I=10 A; Ceff=0.1 uF,39.875,V_pp,Irms=4.4651 A,"ideal ripple; >Vin is model breakdown, not prediction"
+input_bank,Vin=12 V; Vo=3.3 V; f=500 kHz; I=10 A; Ceff=1 uF,3.9875,V_pp,Irms=4.4651 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=3.3 V; f=500 kHz; I=10 A; Ceff=4.7 uF,0.848404255,V_pp,Irms=4.4651 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=3.3 V; f=500 kHz; I=10 A; Ceff=10 uF,0.39875,V_pp,Irms=4.4651 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=3.3 V; f=500 kHz; I=10 A; Ceff=22 uF,0.18125,V_pp,Irms=4.4651 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=3.3 V; f=600 kHz; I=3 A; Ceff=0.1 uF,9.96875,V_pp,Irms=1.3395 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=3.3 V; f=600 kHz; I=3 A; Ceff=1 uF,0.996875,V_pp,Irms=1.3395 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=3.3 V; f=600 kHz; I=3 A; Ceff=4.7 uF,0.212101064,V_pp,Irms=1.3395 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=3.3 V; f=600 kHz; I=3 A; Ceff=10 uF,0.0996875,V_pp,Irms=1.3395 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=3.3 V; f=600 kHz; I=3 A; Ceff=22 uF,0.0453125,V_pp,Irms=1.3395 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=3.3 V; f=600 kHz; I=10 A; Ceff=0.1 uF,33.2291667,V_pp,Irms=4.4651 A,"ideal ripple; >Vin is model breakdown, not prediction"
+input_bank,Vin=12 V; Vo=3.3 V; f=600 kHz; I=10 A; Ceff=1 uF,3.32291667,V_pp,Irms=4.4651 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=3.3 V; f=600 kHz; I=10 A; Ceff=4.7 uF,0.707003546,V_pp,Irms=4.4651 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=3.3 V; f=600 kHz; I=10 A; Ceff=10 uF,0.332291667,V_pp,Irms=4.4651 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=3.3 V; f=600 kHz; I=10 A; Ceff=22 uF,0.151041667,V_pp,Irms=4.4651 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=5 V; f=300 kHz; I=3 A; Ceff=0.1 uF,24.3055556,V_pp,Irms=1.479 A,"ideal ripple; >Vin is model breakdown, not prediction"
+input_bank,Vin=12 V; Vo=5 V; f=300 kHz; I=3 A; Ceff=1 uF,2.43055556,V_pp,Irms=1.479 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=5 V; f=300 kHz; I=3 A; Ceff=4.7 uF,0.51713948,V_pp,Irms=1.479 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=5 V; f=300 kHz; I=3 A; Ceff=10 uF,0.243055556,V_pp,Irms=1.479 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=5 V; f=300 kHz; I=3 A; Ceff=22 uF,0.110479798,V_pp,Irms=1.479 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=5 V; f=300 kHz; I=10 A; Ceff=0.1 uF,81.0185185,V_pp,Irms=4.9301 A,"ideal ripple; >Vin is model breakdown, not prediction"
+input_bank,Vin=12 V; Vo=5 V; f=300 kHz; I=10 A; Ceff=1 uF,8.10185185,V_pp,Irms=4.9301 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=5 V; f=300 kHz; I=10 A; Ceff=4.7 uF,1.72379827,V_pp,Irms=4.9301 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=5 V; f=300 kHz; I=10 A; Ceff=10 uF,0.810185185,V_pp,Irms=4.9301 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=5 V; f=300 kHz; I=10 A; Ceff=22 uF,0.368265993,V_pp,Irms=4.9301 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=5 V; f=500 kHz; I=3 A; Ceff=0.1 uF,14.5833333,V_pp,Irms=1.479 A,"ideal ripple; >Vin is model breakdown, not prediction"
+input_bank,Vin=12 V; Vo=5 V; f=500 kHz; I=3 A; Ceff=1 uF,1.45833333,V_pp,Irms=1.479 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=5 V; f=500 kHz; I=3 A; Ceff=4.7 uF,0.310283688,V_pp,Irms=1.479 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=5 V; f=500 kHz; I=3 A; Ceff=10 uF,0.145833333,V_pp,Irms=1.479 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=5 V; f=500 kHz; I=3 A; Ceff=22 uF,0.0662878788,V_pp,Irms=1.479 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=5 V; f=500 kHz; I=10 A; Ceff=0.1 uF,48.6111111,V_pp,Irms=4.9301 A,"ideal ripple; >Vin is model breakdown, not prediction"
+input_bank,Vin=12 V; Vo=5 V; f=500 kHz; I=10 A; Ceff=1 uF,4.86111111,V_pp,Irms=4.9301 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=5 V; f=500 kHz; I=10 A; Ceff=4.7 uF,1.03427896,V_pp,Irms=4.9301 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=5 V; f=500 kHz; I=10 A; Ceff=10 uF,0.486111111,V_pp,Irms=4.9301 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=5 V; f=500 kHz; I=10 A; Ceff=22 uF,0.220959596,V_pp,Irms=4.9301 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=5 V; f=600 kHz; I=3 A; Ceff=0.1 uF,12.1527778,V_pp,Irms=1.479 A,"ideal ripple; >Vin is model breakdown, not prediction"
+input_bank,Vin=12 V; Vo=5 V; f=600 kHz; I=3 A; Ceff=1 uF,1.21527778,V_pp,Irms=1.479 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=5 V; f=600 kHz; I=3 A; Ceff=4.7 uF,0.25856974,V_pp,Irms=1.479 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=5 V; f=600 kHz; I=3 A; Ceff=10 uF,0.121527778,V_pp,Irms=1.479 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=5 V; f=600 kHz; I=3 A; Ceff=22 uF,0.055239899,V_pp,Irms=1.479 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=5 V; f=600 kHz; I=10 A; Ceff=0.1 uF,40.5092593,V_pp,Irms=4.9301 A,"ideal ripple; >Vin is model breakdown, not prediction"
+input_bank,Vin=12 V; Vo=5 V; f=600 kHz; I=10 A; Ceff=1 uF,4.05092593,V_pp,Irms=4.9301 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=5 V; f=600 kHz; I=10 A; Ceff=4.7 uF,0.861899133,V_pp,Irms=4.9301 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=5 V; f=600 kHz; I=10 A; Ceff=10 uF,0.405092593,V_pp,Irms=4.9301 A,ignores ESR ESL source and ripple
+input_bank,Vin=12 V; Vo=5 V; f=600 kHz; I=10 A; Ceff=22 uF,0.184132997,V_pp,Irms=4.9301 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=1.2 V; f=300 kHz; I=3 A; Ceff=0.1 uF,5.91689751,V_pp,Irms=0.72974 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=1.2 V; f=300 kHz; I=3 A; Ceff=1 uF,0.591689751,V_pp,Irms=0.72974 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=1.2 V; f=300 kHz; I=3 A; Ceff=4.7 uF,0.125891436,V_pp,Irms=0.72974 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=1.2 V; f=300 kHz; I=3 A; Ceff=10 uF,0.0591689751,V_pp,Irms=0.72974 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=1.2 V; f=300 kHz; I=3 A; Ceff=22 uF,0.0268949887,V_pp,Irms=0.72974 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=1.2 V; f=300 kHz; I=10 A; Ceff=0.1 uF,19.7229917,V_pp,Irms=2.4325 A,"ideal ripple; >Vin is model breakdown, not prediction"
+input_bank,Vin=19 V; Vo=1.2 V; f=300 kHz; I=10 A; Ceff=1 uF,1.97229917,V_pp,Irms=2.4325 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=1.2 V; f=300 kHz; I=10 A; Ceff=4.7 uF,0.419638121,V_pp,Irms=2.4325 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=1.2 V; f=300 kHz; I=10 A; Ceff=10 uF,0.197229917,V_pp,Irms=2.4325 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=1.2 V; f=300 kHz; I=10 A; Ceff=22 uF,0.0896499622,V_pp,Irms=2.4325 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=1.2 V; f=500 kHz; I=3 A; Ceff=0.1 uF,3.5501385,V_pp,Irms=0.72974 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=1.2 V; f=500 kHz; I=3 A; Ceff=1 uF,0.35501385,V_pp,Irms=0.72974 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=1.2 V; f=500 kHz; I=3 A; Ceff=4.7 uF,0.0755348618,V_pp,Irms=0.72974 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=1.2 V; f=500 kHz; I=3 A; Ceff=10 uF,0.035501385,V_pp,Irms=0.72974 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=1.2 V; f=500 kHz; I=3 A; Ceff=22 uF,0.0161369932,V_pp,Irms=0.72974 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=1.2 V; f=500 kHz; I=10 A; Ceff=0.1 uF,11.833795,V_pp,Irms=2.4325 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=1.2 V; f=500 kHz; I=10 A; Ceff=1 uF,1.1833795,V_pp,Irms=2.4325 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=1.2 V; f=500 kHz; I=10 A; Ceff=4.7 uF,0.251782873,V_pp,Irms=2.4325 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=1.2 V; f=500 kHz; I=10 A; Ceff=10 uF,0.11833795,V_pp,Irms=2.4325 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=1.2 V; f=500 kHz; I=10 A; Ceff=22 uF,0.0537899773,V_pp,Irms=2.4325 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=1.2 V; f=600 kHz; I=3 A; Ceff=0.1 uF,2.95844875,V_pp,Irms=0.72974 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=1.2 V; f=600 kHz; I=3 A; Ceff=1 uF,0.295844875,V_pp,Irms=0.72974 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=1.2 V; f=600 kHz; I=3 A; Ceff=4.7 uF,0.0629457182,V_pp,Irms=0.72974 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=1.2 V; f=600 kHz; I=3 A; Ceff=10 uF,0.0295844875,V_pp,Irms=0.72974 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=1.2 V; f=600 kHz; I=3 A; Ceff=22 uF,0.0134474943,V_pp,Irms=0.72974 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=1.2 V; f=600 kHz; I=10 A; Ceff=0.1 uF,9.86149584,V_pp,Irms=2.4325 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=1.2 V; f=600 kHz; I=10 A; Ceff=1 uF,0.986149584,V_pp,Irms=2.4325 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=1.2 V; f=600 kHz; I=10 A; Ceff=4.7 uF,0.209819061,V_pp,Irms=2.4325 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=1.2 V; f=600 kHz; I=10 A; Ceff=10 uF,0.0986149584,V_pp,Irms=2.4325 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=1.2 V; f=600 kHz; I=10 A; Ceff=22 uF,0.0448249811,V_pp,Irms=2.4325 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=3.3 V; f=300 kHz; I=3 A; Ceff=0.1 uF,14.3518006,V_pp,Irms=1.1365 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=3.3 V; f=300 kHz; I=3 A; Ceff=1 uF,1.43518006,V_pp,Irms=1.1365 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=3.3 V; f=300 kHz; I=3 A; Ceff=4.7 uF,0.305357459,V_pp,Irms=1.1365 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=3.3 V; f=300 kHz; I=3 A; Ceff=10 uF,0.143518006,V_pp,Irms=1.1365 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=3.3 V; f=300 kHz; I=3 A; Ceff=22 uF,0.0652354571,V_pp,Irms=1.1365 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=3.3 V; f=300 kHz; I=10 A; Ceff=0.1 uF,47.8393352,V_pp,Irms=3.7884 A,"ideal ripple; >Vin is model breakdown, not prediction"
+input_bank,Vin=19 V; Vo=3.3 V; f=300 kHz; I=10 A; Ceff=1 uF,4.78393352,V_pp,Irms=3.7884 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=3.3 V; f=300 kHz; I=10 A; Ceff=4.7 uF,1.0178582,V_pp,Irms=3.7884 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=3.3 V; f=300 kHz; I=10 A; Ceff=10 uF,0.478393352,V_pp,Irms=3.7884 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=3.3 V; f=300 kHz; I=10 A; Ceff=22 uF,0.217451524,V_pp,Irms=3.7884 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=3.3 V; f=500 kHz; I=3 A; Ceff=0.1 uF,8.61108033,V_pp,Irms=1.1365 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=3.3 V; f=500 kHz; I=3 A; Ceff=1 uF,0.861108033,V_pp,Irms=1.1365 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=3.3 V; f=500 kHz; I=3 A; Ceff=4.7 uF,0.183214475,V_pp,Irms=1.1365 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=3.3 V; f=500 kHz; I=3 A; Ceff=10 uF,0.0861108033,V_pp,Irms=1.1365 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=3.3 V; f=500 kHz; I=3 A; Ceff=22 uF,0.0391412742,V_pp,Irms=1.1365 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=3.3 V; f=500 kHz; I=10 A; Ceff=0.1 uF,28.7036011,V_pp,Irms=3.7884 A,"ideal ripple; >Vin is model breakdown, not prediction"
+input_bank,Vin=19 V; Vo=3.3 V; f=500 kHz; I=10 A; Ceff=1 uF,2.87036011,V_pp,Irms=3.7884 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=3.3 V; f=500 kHz; I=10 A; Ceff=4.7 uF,0.610714917,V_pp,Irms=3.7884 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=3.3 V; f=500 kHz; I=10 A; Ceff=10 uF,0.287036011,V_pp,Irms=3.7884 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=3.3 V; f=500 kHz; I=10 A; Ceff=22 uF,0.130470914,V_pp,Irms=3.7884 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=3.3 V; f=600 kHz; I=3 A; Ceff=0.1 uF,7.17590028,V_pp,Irms=1.1365 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=3.3 V; f=600 kHz; I=3 A; Ceff=1 uF,0.717590028,V_pp,Irms=1.1365 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=3.3 V; f=600 kHz; I=3 A; Ceff=4.7 uF,0.152678729,V_pp,Irms=1.1365 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=3.3 V; f=600 kHz; I=3 A; Ceff=10 uF,0.0717590028,V_pp,Irms=1.1365 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=3.3 V; f=600 kHz; I=3 A; Ceff=22 uF,0.0326177285,V_pp,Irms=1.1365 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=3.3 V; f=600 kHz; I=10 A; Ceff=0.1 uF,23.9196676,V_pp,Irms=3.7884 A,"ideal ripple; >Vin is model breakdown, not prediction"
+input_bank,Vin=19 V; Vo=3.3 V; f=600 kHz; I=10 A; Ceff=1 uF,2.39196676,V_pp,Irms=3.7884 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=3.3 V; f=600 kHz; I=10 A; Ceff=4.7 uF,0.508929098,V_pp,Irms=3.7884 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=3.3 V; f=600 kHz; I=10 A; Ceff=10 uF,0.239196676,V_pp,Irms=3.7884 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=3.3 V; f=600 kHz; I=10 A; Ceff=22 uF,0.108725762,V_pp,Irms=3.7884 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=5 V; f=300 kHz; I=3 A; Ceff=0.1 uF,19.3905817,V_pp,Irms=1.321 A,"ideal ripple; >Vin is model breakdown, not prediction"
+input_bank,Vin=19 V; Vo=5 V; f=300 kHz; I=3 A; Ceff=1 uF,1.93905817,V_pp,Irms=1.321 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=5 V; f=300 kHz; I=3 A; Ceff=4.7 uF,0.412565568,V_pp,Irms=1.321 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=5 V; f=300 kHz; I=3 A; Ceff=10 uF,0.193905817,V_pp,Irms=1.321 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=5 V; f=300 kHz; I=3 A; Ceff=22 uF,0.0881390078,V_pp,Irms=1.321 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=5 V; f=300 kHz; I=10 A; Ceff=0.1 uF,64.6352724,V_pp,Irms=4.4035 A,"ideal ripple; >Vin is model breakdown, not prediction"
+input_bank,Vin=19 V; Vo=5 V; f=300 kHz; I=10 A; Ceff=1 uF,6.46352724,V_pp,Irms=4.4035 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=5 V; f=300 kHz; I=10 A; Ceff=4.7 uF,1.37521856,V_pp,Irms=4.4035 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=5 V; f=300 kHz; I=10 A; Ceff=10 uF,0.646352724,V_pp,Irms=4.4035 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=5 V; f=300 kHz; I=10 A; Ceff=22 uF,0.293796693,V_pp,Irms=4.4035 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=5 V; f=500 kHz; I=3 A; Ceff=0.1 uF,11.634349,V_pp,Irms=1.321 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=5 V; f=500 kHz; I=3 A; Ceff=1 uF,1.1634349,V_pp,Irms=1.321 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=5 V; f=500 kHz; I=3 A; Ceff=4.7 uF,0.247539341,V_pp,Irms=1.321 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=5 V; f=500 kHz; I=3 A; Ceff=10 uF,0.11634349,V_pp,Irms=1.321 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=5 V; f=500 kHz; I=3 A; Ceff=22 uF,0.0528834047,V_pp,Irms=1.321 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=5 V; f=500 kHz; I=10 A; Ceff=0.1 uF,38.7811634,V_pp,Irms=4.4035 A,"ideal ripple; >Vin is model breakdown, not prediction"
+input_bank,Vin=19 V; Vo=5 V; f=500 kHz; I=10 A; Ceff=1 uF,3.87811634,V_pp,Irms=4.4035 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=5 V; f=500 kHz; I=10 A; Ceff=4.7 uF,0.825131137,V_pp,Irms=4.4035 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=5 V; f=500 kHz; I=10 A; Ceff=10 uF,0.387811634,V_pp,Irms=4.4035 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=5 V; f=500 kHz; I=10 A; Ceff=22 uF,0.176278016,V_pp,Irms=4.4035 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=5 V; f=600 kHz; I=3 A; Ceff=0.1 uF,9.69529086,V_pp,Irms=1.321 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=5 V; f=600 kHz; I=3 A; Ceff=1 uF,0.969529086,V_pp,Irms=1.321 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=5 V; f=600 kHz; I=3 A; Ceff=4.7 uF,0.206282784,V_pp,Irms=1.321 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=5 V; f=600 kHz; I=3 A; Ceff=10 uF,0.0969529086,V_pp,Irms=1.321 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=5 V; f=600 kHz; I=3 A; Ceff=22 uF,0.0440695039,V_pp,Irms=1.321 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=5 V; f=600 kHz; I=10 A; Ceff=0.1 uF,32.3176362,V_pp,Irms=4.4035 A,"ideal ripple; >Vin is model breakdown, not prediction"
+input_bank,Vin=19 V; Vo=5 V; f=600 kHz; I=10 A; Ceff=1 uF,3.23176362,V_pp,Irms=4.4035 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=5 V; f=600 kHz; I=10 A; Ceff=4.7 uF,0.687609281,V_pp,Irms=4.4035 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=5 V; f=600 kHz; I=10 A; Ceff=10 uF,0.323176362,V_pp,Irms=4.4035 A,ignores ESR ESL source and ripple
+input_bank,Vin=19 V; Vo=5 V; f=600 kHz; I=10 A; Ceff=22 uF,0.146898346,V_pp,Irms=4.4035 A,ignores ESR ESL source and ripple
+inductor,Vin=12 V; Vo=1.0 V; f=300 kHz; L=0.45 uH; I=1 A,6.79012346,A_pp,CCM_min=3.3951 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=1.0 V; f=300 kHz; L=0.45 uH; I=3 A,6.79012346,A_pp,CCM_min=3.3951 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=1.0 V; f=300 kHz; L=0.45 uH; I=10 A,6.79012346,A_pp,CCM_min=3.3951 A,ideal Ipeak=13.395 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=300 kHz; L=0.47 uH; I=1 A,6.50118203,A_pp,CCM_min=3.2506 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=1.0 V; f=300 kHz; L=0.47 uH; I=3 A,6.50118203,A_pp,CCM_min=3.2506 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=1.0 V; f=300 kHz; L=0.47 uH; I=10 A,6.50118203,A_pp,CCM_min=3.2506 A,ideal Ipeak=13.251 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=300 kHz; L=2.2 uH; I=1 A,1.38888889,A_pp,CCM_min=0.69444 A,ideal Ipeak=1.6944 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=300 kHz; L=2.2 uH; I=3 A,1.38888889,A_pp,CCM_min=0.69444 A,ideal Ipeak=3.6944 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=300 kHz; L=2.2 uH; I=10 A,1.38888889,A_pp,CCM_min=0.69444 A,ideal Ipeak=10.694 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=300 kHz; L=3.3 uH; I=1 A,0.925925926,A_pp,CCM_min=0.46296 A,ideal Ipeak=1.463 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=300 kHz; L=3.3 uH; I=3 A,0.925925926,A_pp,CCM_min=0.46296 A,ideal Ipeak=3.463 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=300 kHz; L=3.3 uH; I=10 A,0.925925926,A_pp,CCM_min=0.46296 A,ideal Ipeak=10.463 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=300 kHz; L=22 uH; I=1 A,0.138888889,A_pp,CCM_min=0.069444 A,ideal Ipeak=1.0694 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=300 kHz; L=22 uH; I=3 A,0.138888889,A_pp,CCM_min=0.069444 A,ideal Ipeak=3.0694 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=300 kHz; L=22 uH; I=10 A,0.138888889,A_pp,CCM_min=0.069444 A,ideal Ipeak=10.069 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=500 kHz; L=0.45 uH; I=1 A,4.07407407,A_pp,CCM_min=2.037 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=1.0 V; f=500 kHz; L=0.45 uH; I=3 A,4.07407407,A_pp,CCM_min=2.037 A,ideal Ipeak=5.037 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=500 kHz; L=0.45 uH; I=10 A,4.07407407,A_pp,CCM_min=2.037 A,ideal Ipeak=12.037 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=500 kHz; L=0.47 uH; I=1 A,3.90070922,A_pp,CCM_min=1.9504 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=1.0 V; f=500 kHz; L=0.47 uH; I=3 A,3.90070922,A_pp,CCM_min=1.9504 A,ideal Ipeak=4.9504 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=500 kHz; L=0.47 uH; I=10 A,3.90070922,A_pp,CCM_min=1.9504 A,ideal Ipeak=11.95 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=500 kHz; L=2.2 uH; I=1 A,0.833333333,A_pp,CCM_min=0.41667 A,ideal Ipeak=1.4167 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=500 kHz; L=2.2 uH; I=3 A,0.833333333,A_pp,CCM_min=0.41667 A,ideal Ipeak=3.4167 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=500 kHz; L=2.2 uH; I=10 A,0.833333333,A_pp,CCM_min=0.41667 A,ideal Ipeak=10.417 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=500 kHz; L=3.3 uH; I=1 A,0.555555556,A_pp,CCM_min=0.27778 A,ideal Ipeak=1.2778 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=500 kHz; L=3.3 uH; I=3 A,0.555555556,A_pp,CCM_min=0.27778 A,ideal Ipeak=3.2778 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=500 kHz; L=3.3 uH; I=10 A,0.555555556,A_pp,CCM_min=0.27778 A,ideal Ipeak=10.278 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=500 kHz; L=22 uH; I=1 A,0.0833333333,A_pp,CCM_min=0.041667 A,ideal Ipeak=1.0417 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=500 kHz; L=22 uH; I=3 A,0.0833333333,A_pp,CCM_min=0.041667 A,ideal Ipeak=3.0417 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=500 kHz; L=22 uH; I=10 A,0.0833333333,A_pp,CCM_min=0.041667 A,ideal Ipeak=10.042 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=600 kHz; L=0.45 uH; I=1 A,3.39506173,A_pp,CCM_min=1.6975 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=1.0 V; f=600 kHz; L=0.45 uH; I=3 A,3.39506173,A_pp,CCM_min=1.6975 A,ideal Ipeak=4.6975 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=600 kHz; L=0.45 uH; I=10 A,3.39506173,A_pp,CCM_min=1.6975 A,ideal Ipeak=11.698 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=600 kHz; L=0.47 uH; I=1 A,3.25059102,A_pp,CCM_min=1.6253 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=1.0 V; f=600 kHz; L=0.47 uH; I=3 A,3.25059102,A_pp,CCM_min=1.6253 A,ideal Ipeak=4.6253 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=600 kHz; L=0.47 uH; I=10 A,3.25059102,A_pp,CCM_min=1.6253 A,ideal Ipeak=11.625 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=600 kHz; L=2.2 uH; I=1 A,0.694444444,A_pp,CCM_min=0.34722 A,ideal Ipeak=1.3472 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=600 kHz; L=2.2 uH; I=3 A,0.694444444,A_pp,CCM_min=0.34722 A,ideal Ipeak=3.3472 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=600 kHz; L=2.2 uH; I=10 A,0.694444444,A_pp,CCM_min=0.34722 A,ideal Ipeak=10.347 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=600 kHz; L=3.3 uH; I=1 A,0.462962963,A_pp,CCM_min=0.23148 A,ideal Ipeak=1.2315 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=600 kHz; L=3.3 uH; I=3 A,0.462962963,A_pp,CCM_min=0.23148 A,ideal Ipeak=3.2315 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=600 kHz; L=3.3 uH; I=10 A,0.462962963,A_pp,CCM_min=0.23148 A,ideal Ipeak=10.231 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=600 kHz; L=22 uH; I=1 A,0.0694444444,A_pp,CCM_min=0.034722 A,ideal Ipeak=1.0347 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=600 kHz; L=22 uH; I=3 A,0.0694444444,A_pp,CCM_min=0.034722 A,ideal Ipeak=3.0347 A; no saturation check
+inductor,Vin=12 V; Vo=1.0 V; f=600 kHz; L=22 uH; I=10 A,0.0694444444,A_pp,CCM_min=0.034722 A,ideal Ipeak=10.035 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=300 kHz; L=0.45 uH; I=1 A,8,A_pp,CCM_min=4 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=1.2 V; f=300 kHz; L=0.45 uH; I=3 A,8,A_pp,CCM_min=4 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=1.2 V; f=300 kHz; L=0.45 uH; I=10 A,8,A_pp,CCM_min=4 A,ideal Ipeak=14 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=300 kHz; L=0.47 uH; I=1 A,7.65957447,A_pp,CCM_min=3.8298 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=1.2 V; f=300 kHz; L=0.47 uH; I=3 A,7.65957447,A_pp,CCM_min=3.8298 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=1.2 V; f=300 kHz; L=0.47 uH; I=10 A,7.65957447,A_pp,CCM_min=3.8298 A,ideal Ipeak=13.83 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=300 kHz; L=2.2 uH; I=1 A,1.63636364,A_pp,CCM_min=0.81818 A,ideal Ipeak=1.8182 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=300 kHz; L=2.2 uH; I=3 A,1.63636364,A_pp,CCM_min=0.81818 A,ideal Ipeak=3.8182 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=300 kHz; L=2.2 uH; I=10 A,1.63636364,A_pp,CCM_min=0.81818 A,ideal Ipeak=10.818 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=300 kHz; L=3.3 uH; I=1 A,1.09090909,A_pp,CCM_min=0.54545 A,ideal Ipeak=1.5455 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=300 kHz; L=3.3 uH; I=3 A,1.09090909,A_pp,CCM_min=0.54545 A,ideal Ipeak=3.5455 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=300 kHz; L=3.3 uH; I=10 A,1.09090909,A_pp,CCM_min=0.54545 A,ideal Ipeak=10.545 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=300 kHz; L=22 uH; I=1 A,0.163636364,A_pp,CCM_min=0.081818 A,ideal Ipeak=1.0818 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=300 kHz; L=22 uH; I=3 A,0.163636364,A_pp,CCM_min=0.081818 A,ideal Ipeak=3.0818 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=300 kHz; L=22 uH; I=10 A,0.163636364,A_pp,CCM_min=0.081818 A,ideal Ipeak=10.082 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=500 kHz; L=0.45 uH; I=1 A,4.8,A_pp,CCM_min=2.4 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=1.2 V; f=500 kHz; L=0.45 uH; I=3 A,4.8,A_pp,CCM_min=2.4 A,ideal Ipeak=5.4 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=500 kHz; L=0.45 uH; I=10 A,4.8,A_pp,CCM_min=2.4 A,ideal Ipeak=12.4 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=500 kHz; L=0.47 uH; I=1 A,4.59574468,A_pp,CCM_min=2.2979 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=1.2 V; f=500 kHz; L=0.47 uH; I=3 A,4.59574468,A_pp,CCM_min=2.2979 A,ideal Ipeak=5.2979 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=500 kHz; L=0.47 uH; I=10 A,4.59574468,A_pp,CCM_min=2.2979 A,ideal Ipeak=12.298 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=500 kHz; L=2.2 uH; I=1 A,0.981818182,A_pp,CCM_min=0.49091 A,ideal Ipeak=1.4909 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=500 kHz; L=2.2 uH; I=3 A,0.981818182,A_pp,CCM_min=0.49091 A,ideal Ipeak=3.4909 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=500 kHz; L=2.2 uH; I=10 A,0.981818182,A_pp,CCM_min=0.49091 A,ideal Ipeak=10.491 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=500 kHz; L=3.3 uH; I=1 A,0.654545455,A_pp,CCM_min=0.32727 A,ideal Ipeak=1.3273 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=500 kHz; L=3.3 uH; I=3 A,0.654545455,A_pp,CCM_min=0.32727 A,ideal Ipeak=3.3273 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=500 kHz; L=3.3 uH; I=10 A,0.654545455,A_pp,CCM_min=0.32727 A,ideal Ipeak=10.327 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=500 kHz; L=22 uH; I=1 A,0.0981818182,A_pp,CCM_min=0.049091 A,ideal Ipeak=1.0491 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=500 kHz; L=22 uH; I=3 A,0.0981818182,A_pp,CCM_min=0.049091 A,ideal Ipeak=3.0491 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=500 kHz; L=22 uH; I=10 A,0.0981818182,A_pp,CCM_min=0.049091 A,ideal Ipeak=10.049 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=600 kHz; L=0.45 uH; I=1 A,4,A_pp,CCM_min=2 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=1.2 V; f=600 kHz; L=0.45 uH; I=3 A,4,A_pp,CCM_min=2 A,ideal Ipeak=5 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=600 kHz; L=0.45 uH; I=10 A,4,A_pp,CCM_min=2 A,ideal Ipeak=12 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=600 kHz; L=0.47 uH; I=1 A,3.82978723,A_pp,CCM_min=1.9149 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=1.2 V; f=600 kHz; L=0.47 uH; I=3 A,3.82978723,A_pp,CCM_min=1.9149 A,ideal Ipeak=4.9149 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=600 kHz; L=0.47 uH; I=10 A,3.82978723,A_pp,CCM_min=1.9149 A,ideal Ipeak=11.915 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=600 kHz; L=2.2 uH; I=1 A,0.818181818,A_pp,CCM_min=0.40909 A,ideal Ipeak=1.4091 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=600 kHz; L=2.2 uH; I=3 A,0.818181818,A_pp,CCM_min=0.40909 A,ideal Ipeak=3.4091 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=600 kHz; L=2.2 uH; I=10 A,0.818181818,A_pp,CCM_min=0.40909 A,ideal Ipeak=10.409 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=600 kHz; L=3.3 uH; I=1 A,0.545454545,A_pp,CCM_min=0.27273 A,ideal Ipeak=1.2727 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=600 kHz; L=3.3 uH; I=3 A,0.545454545,A_pp,CCM_min=0.27273 A,ideal Ipeak=3.2727 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=600 kHz; L=3.3 uH; I=10 A,0.545454545,A_pp,CCM_min=0.27273 A,ideal Ipeak=10.273 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=600 kHz; L=22 uH; I=1 A,0.0818181818,A_pp,CCM_min=0.040909 A,ideal Ipeak=1.0409 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=600 kHz; L=22 uH; I=3 A,0.0818181818,A_pp,CCM_min=0.040909 A,ideal Ipeak=3.0409 A; no saturation check
+inductor,Vin=12 V; Vo=1.2 V; f=600 kHz; L=22 uH; I=10 A,0.0818181818,A_pp,CCM_min=0.040909 A,ideal Ipeak=10.041 A; no saturation check
+inductor,Vin=12 V; Vo=3.3 V; f=300 kHz; L=0.45 uH; I=1 A,17.7222222,A_pp,CCM_min=8.8611 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=3.3 V; f=300 kHz; L=0.45 uH; I=3 A,17.7222222,A_pp,CCM_min=8.8611 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=3.3 V; f=300 kHz; L=0.45 uH; I=10 A,17.7222222,A_pp,CCM_min=8.8611 A,ideal Ipeak=18.861 A; no saturation check
+inductor,Vin=12 V; Vo=3.3 V; f=300 kHz; L=0.47 uH; I=1 A,16.9680851,A_pp,CCM_min=8.484 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=3.3 V; f=300 kHz; L=0.47 uH; I=3 A,16.9680851,A_pp,CCM_min=8.484 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=3.3 V; f=300 kHz; L=0.47 uH; I=10 A,16.9680851,A_pp,CCM_min=8.484 A,ideal Ipeak=18.484 A; no saturation check
+inductor,Vin=12 V; Vo=3.3 V; f=300 kHz; L=2.2 uH; I=1 A,3.625,A_pp,CCM_min=1.8125 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=3.3 V; f=300 kHz; L=2.2 uH; I=3 A,3.625,A_pp,CCM_min=1.8125 A,ideal Ipeak=4.8125 A; no saturation check
+inductor,Vin=12 V; Vo=3.3 V; f=300 kHz; L=2.2 uH; I=10 A,3.625,A_pp,CCM_min=1.8125 A,ideal Ipeak=11.812 A; no saturation check
+inductor,Vin=12 V; Vo=3.3 V; f=300 kHz; L=3.3 uH; I=1 A,2.41666667,A_pp,CCM_min=1.2083 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=3.3 V; f=300 kHz; L=3.3 uH; I=3 A,2.41666667,A_pp,CCM_min=1.2083 A,ideal Ipeak=4.2083 A; no saturation check
+inductor,Vin=12 V; Vo=3.3 V; f=300 kHz; L=3.3 uH; I=10 A,2.41666667,A_pp,CCM_min=1.2083 A,ideal Ipeak=11.208 A; no saturation check
+inductor,Vin=12 V; Vo=3.3 V; f=300 kHz; L=22 uH; I=1 A,0.3625,A_pp,CCM_min=0.18125 A,ideal Ipeak=1.1812 A; no saturation check
+inductor,Vin=12 V; Vo=3.3 V; f=300 kHz; L=22 uH; I=3 A,0.3625,A_pp,CCM_min=0.18125 A,ideal Ipeak=3.1812 A; no saturation check
+inductor,Vin=12 V; Vo=3.3 V; f=300 kHz; L=22 uH; I=10 A,0.3625,A_pp,CCM_min=0.18125 A,ideal Ipeak=10.181 A; no saturation check
+inductor,Vin=12 V; Vo=3.3 V; f=500 kHz; L=0.45 uH; I=1 A,10.6333333,A_pp,CCM_min=5.3167 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=3.3 V; f=500 kHz; L=0.45 uH; I=3 A,10.6333333,A_pp,CCM_min=5.3167 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=3.3 V; f=500 kHz; L=0.45 uH; I=10 A,10.6333333,A_pp,CCM_min=5.3167 A,ideal Ipeak=15.317 A; no saturation check
+inductor,Vin=12 V; Vo=3.3 V; f=500 kHz; L=0.47 uH; I=1 A,10.1808511,A_pp,CCM_min=5.0904 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=3.3 V; f=500 kHz; L=0.47 uH; I=3 A,10.1808511,A_pp,CCM_min=5.0904 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=3.3 V; f=500 kHz; L=0.47 uH; I=10 A,10.1808511,A_pp,CCM_min=5.0904 A,ideal Ipeak=15.09 A; no saturation check
+inductor,Vin=12 V; Vo=3.3 V; f=500 kHz; L=2.2 uH; I=1 A,2.175,A_pp,CCM_min=1.0875 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=3.3 V; f=500 kHz; L=2.2 uH; I=3 A,2.175,A_pp,CCM_min=1.0875 A,ideal Ipeak=4.0875 A; no saturation check
+inductor,Vin=12 V; Vo=3.3 V; f=500 kHz; L=2.2 uH; I=10 A,2.175,A_pp,CCM_min=1.0875 A,ideal Ipeak=11.088 A; no saturation check
+inductor,Vin=12 V; Vo=3.3 V; f=500 kHz; L=3.3 uH; I=1 A,1.45,A_pp,CCM_min=0.725 A,ideal Ipeak=1.725 A; no saturation check
+inductor,Vin=12 V; Vo=3.3 V; f=500 kHz; L=3.3 uH; I=3 A,1.45,A_pp,CCM_min=0.725 A,ideal Ipeak=3.725 A; no saturation check
+inductor,Vin=12 V; Vo=3.3 V; f=500 kHz; L=3.3 uH; I=10 A,1.45,A_pp,CCM_min=0.725 A,ideal Ipeak=10.725 A; no saturation check
+inductor,Vin=12 V; Vo=3.3 V; f=500 kHz; L=22 uH; I=1 A,0.2175,A_pp,CCM_min=0.10875 A,ideal Ipeak=1.1087 A; no saturation check
+inductor,Vin=12 V; Vo=3.3 V; f=500 kHz; L=22 uH; I=3 A,0.2175,A_pp,CCM_min=0.10875 A,ideal Ipeak=3.1088 A; no saturation check
+inductor,Vin=12 V; Vo=3.3 V; f=500 kHz; L=22 uH; I=10 A,0.2175,A_pp,CCM_min=0.10875 A,ideal Ipeak=10.109 A; no saturation check
+inductor,Vin=12 V; Vo=3.3 V; f=600 kHz; L=0.45 uH; I=1 A,8.86111111,A_pp,CCM_min=4.4306 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=3.3 V; f=600 kHz; L=0.45 uH; I=3 A,8.86111111,A_pp,CCM_min=4.4306 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=3.3 V; f=600 kHz; L=0.45 uH; I=10 A,8.86111111,A_pp,CCM_min=4.4306 A,ideal Ipeak=14.431 A; no saturation check
+inductor,Vin=12 V; Vo=3.3 V; f=600 kHz; L=0.47 uH; I=1 A,8.48404255,A_pp,CCM_min=4.242 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=3.3 V; f=600 kHz; L=0.47 uH; I=3 A,8.48404255,A_pp,CCM_min=4.242 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=3.3 V; f=600 kHz; L=0.47 uH; I=10 A,8.48404255,A_pp,CCM_min=4.242 A,ideal Ipeak=14.242 A; no saturation check
+inductor,Vin=12 V; Vo=3.3 V; f=600 kHz; L=2.2 uH; I=1 A,1.8125,A_pp,CCM_min=0.90625 A,ideal Ipeak=1.9062 A; no saturation check
+inductor,Vin=12 V; Vo=3.3 V; f=600 kHz; L=2.2 uH; I=3 A,1.8125,A_pp,CCM_min=0.90625 A,ideal Ipeak=3.9062 A; no saturation check
+inductor,Vin=12 V; Vo=3.3 V; f=600 kHz; L=2.2 uH; I=10 A,1.8125,A_pp,CCM_min=0.90625 A,ideal Ipeak=10.906 A; no saturation check
+inductor,Vin=12 V; Vo=3.3 V; f=600 kHz; L=3.3 uH; I=1 A,1.20833333,A_pp,CCM_min=0.60417 A,ideal Ipeak=1.6042 A; no saturation check
+inductor,Vin=12 V; Vo=3.3 V; f=600 kHz; L=3.3 uH; I=3 A,1.20833333,A_pp,CCM_min=0.60417 A,ideal Ipeak=3.6042 A; no saturation check
+inductor,Vin=12 V; Vo=3.3 V; f=600 kHz; L=3.3 uH; I=10 A,1.20833333,A_pp,CCM_min=0.60417 A,ideal Ipeak=10.604 A; no saturation check
+inductor,Vin=12 V; Vo=3.3 V; f=600 kHz; L=22 uH; I=1 A,0.18125,A_pp,CCM_min=0.090625 A,ideal Ipeak=1.0906 A; no saturation check
+inductor,Vin=12 V; Vo=3.3 V; f=600 kHz; L=22 uH; I=3 A,0.18125,A_pp,CCM_min=0.090625 A,ideal Ipeak=3.0906 A; no saturation check
+inductor,Vin=12 V; Vo=3.3 V; f=600 kHz; L=22 uH; I=10 A,0.18125,A_pp,CCM_min=0.090625 A,ideal Ipeak=10.091 A; no saturation check
+inductor,Vin=12 V; Vo=5 V; f=300 kHz; L=0.45 uH; I=1 A,21.6049383,A_pp,CCM_min=10.802 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=5 V; f=300 kHz; L=0.45 uH; I=3 A,21.6049383,A_pp,CCM_min=10.802 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=5 V; f=300 kHz; L=0.45 uH; I=10 A,21.6049383,A_pp,CCM_min=10.802 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=5 V; f=300 kHz; L=0.47 uH; I=1 A,20.6855792,A_pp,CCM_min=10.343 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=5 V; f=300 kHz; L=0.47 uH; I=3 A,20.6855792,A_pp,CCM_min=10.343 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=5 V; f=300 kHz; L=0.47 uH; I=10 A,20.6855792,A_pp,CCM_min=10.343 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=5 V; f=300 kHz; L=2.2 uH; I=1 A,4.41919192,A_pp,CCM_min=2.2096 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=5 V; f=300 kHz; L=2.2 uH; I=3 A,4.41919192,A_pp,CCM_min=2.2096 A,ideal Ipeak=5.2096 A; no saturation check
+inductor,Vin=12 V; Vo=5 V; f=300 kHz; L=2.2 uH; I=10 A,4.41919192,A_pp,CCM_min=2.2096 A,ideal Ipeak=12.21 A; no saturation check
+inductor,Vin=12 V; Vo=5 V; f=300 kHz; L=3.3 uH; I=1 A,2.94612795,A_pp,CCM_min=1.4731 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=5 V; f=300 kHz; L=3.3 uH; I=3 A,2.94612795,A_pp,CCM_min=1.4731 A,ideal Ipeak=4.4731 A; no saturation check
+inductor,Vin=12 V; Vo=5 V; f=300 kHz; L=3.3 uH; I=10 A,2.94612795,A_pp,CCM_min=1.4731 A,ideal Ipeak=11.473 A; no saturation check
+inductor,Vin=12 V; Vo=5 V; f=300 kHz; L=22 uH; I=1 A,0.441919192,A_pp,CCM_min=0.22096 A,ideal Ipeak=1.221 A; no saturation check
+inductor,Vin=12 V; Vo=5 V; f=300 kHz; L=22 uH; I=3 A,0.441919192,A_pp,CCM_min=0.22096 A,ideal Ipeak=3.221 A; no saturation check
+inductor,Vin=12 V; Vo=5 V; f=300 kHz; L=22 uH; I=10 A,0.441919192,A_pp,CCM_min=0.22096 A,ideal Ipeak=10.221 A; no saturation check
+inductor,Vin=12 V; Vo=5 V; f=500 kHz; L=0.45 uH; I=1 A,12.962963,A_pp,CCM_min=6.4815 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=5 V; f=500 kHz; L=0.45 uH; I=3 A,12.962963,A_pp,CCM_min=6.4815 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=5 V; f=500 kHz; L=0.45 uH; I=10 A,12.962963,A_pp,CCM_min=6.4815 A,ideal Ipeak=16.481 A; no saturation check
+inductor,Vin=12 V; Vo=5 V; f=500 kHz; L=0.47 uH; I=1 A,12.4113475,A_pp,CCM_min=6.2057 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=5 V; f=500 kHz; L=0.47 uH; I=3 A,12.4113475,A_pp,CCM_min=6.2057 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=5 V; f=500 kHz; L=0.47 uH; I=10 A,12.4113475,A_pp,CCM_min=6.2057 A,ideal Ipeak=16.206 A; no saturation check
+inductor,Vin=12 V; Vo=5 V; f=500 kHz; L=2.2 uH; I=1 A,2.65151515,A_pp,CCM_min=1.3258 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=5 V; f=500 kHz; L=2.2 uH; I=3 A,2.65151515,A_pp,CCM_min=1.3258 A,ideal Ipeak=4.3258 A; no saturation check
+inductor,Vin=12 V; Vo=5 V; f=500 kHz; L=2.2 uH; I=10 A,2.65151515,A_pp,CCM_min=1.3258 A,ideal Ipeak=11.326 A; no saturation check
+inductor,Vin=12 V; Vo=5 V; f=500 kHz; L=3.3 uH; I=1 A,1.76767677,A_pp,CCM_min=0.88384 A,ideal Ipeak=1.8838 A; no saturation check
+inductor,Vin=12 V; Vo=5 V; f=500 kHz; L=3.3 uH; I=3 A,1.76767677,A_pp,CCM_min=0.88384 A,ideal Ipeak=3.8838 A; no saturation check
+inductor,Vin=12 V; Vo=5 V; f=500 kHz; L=3.3 uH; I=10 A,1.76767677,A_pp,CCM_min=0.88384 A,ideal Ipeak=10.884 A; no saturation check
+inductor,Vin=12 V; Vo=5 V; f=500 kHz; L=22 uH; I=1 A,0.265151515,A_pp,CCM_min=0.13258 A,ideal Ipeak=1.1326 A; no saturation check
+inductor,Vin=12 V; Vo=5 V; f=500 kHz; L=22 uH; I=3 A,0.265151515,A_pp,CCM_min=0.13258 A,ideal Ipeak=3.1326 A; no saturation check
+inductor,Vin=12 V; Vo=5 V; f=500 kHz; L=22 uH; I=10 A,0.265151515,A_pp,CCM_min=0.13258 A,ideal Ipeak=10.133 A; no saturation check
+inductor,Vin=12 V; Vo=5 V; f=600 kHz; L=0.45 uH; I=1 A,10.8024691,A_pp,CCM_min=5.4012 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=5 V; f=600 kHz; L=0.45 uH; I=3 A,10.8024691,A_pp,CCM_min=5.4012 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=5 V; f=600 kHz; L=0.45 uH; I=10 A,10.8024691,A_pp,CCM_min=5.4012 A,ideal Ipeak=15.401 A; no saturation check
+inductor,Vin=12 V; Vo=5 V; f=600 kHz; L=0.47 uH; I=1 A,10.3427896,A_pp,CCM_min=5.1714 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=5 V; f=600 kHz; L=0.47 uH; I=3 A,10.3427896,A_pp,CCM_min=5.1714 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=5 V; f=600 kHz; L=0.47 uH; I=10 A,10.3427896,A_pp,CCM_min=5.1714 A,ideal Ipeak=15.171 A; no saturation check
+inductor,Vin=12 V; Vo=5 V; f=600 kHz; L=2.2 uH; I=1 A,2.20959596,A_pp,CCM_min=1.1048 A,CCM not self-consistent
+inductor,Vin=12 V; Vo=5 V; f=600 kHz; L=2.2 uH; I=3 A,2.20959596,A_pp,CCM_min=1.1048 A,ideal Ipeak=4.1048 A; no saturation check
+inductor,Vin=12 V; Vo=5 V; f=600 kHz; L=2.2 uH; I=10 A,2.20959596,A_pp,CCM_min=1.1048 A,ideal Ipeak=11.105 A; no saturation check
+inductor,Vin=12 V; Vo=5 V; f=600 kHz; L=3.3 uH; I=1 A,1.47306397,A_pp,CCM_min=0.73653 A,ideal Ipeak=1.7365 A; no saturation check
+inductor,Vin=12 V; Vo=5 V; f=600 kHz; L=3.3 uH; I=3 A,1.47306397,A_pp,CCM_min=0.73653 A,ideal Ipeak=3.7365 A; no saturation check
+inductor,Vin=12 V; Vo=5 V; f=600 kHz; L=3.3 uH; I=10 A,1.47306397,A_pp,CCM_min=0.73653 A,ideal Ipeak=10.737 A; no saturation check
+inductor,Vin=12 V; Vo=5 V; f=600 kHz; L=22 uH; I=1 A,0.220959596,A_pp,CCM_min=0.11048 A,ideal Ipeak=1.1105 A; no saturation check
+inductor,Vin=12 V; Vo=5 V; f=600 kHz; L=22 uH; I=3 A,0.220959596,A_pp,CCM_min=0.11048 A,ideal Ipeak=3.1105 A; no saturation check
+inductor,Vin=12 V; Vo=5 V; f=600 kHz; L=22 uH; I=10 A,0.220959596,A_pp,CCM_min=0.11048 A,ideal Ipeak=10.11 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=300 kHz; L=0.45 uH; I=1 A,7.01754386,A_pp,CCM_min=3.5088 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=1.0 V; f=300 kHz; L=0.45 uH; I=3 A,7.01754386,A_pp,CCM_min=3.5088 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=1.0 V; f=300 kHz; L=0.45 uH; I=10 A,7.01754386,A_pp,CCM_min=3.5088 A,ideal Ipeak=13.509 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=300 kHz; L=0.47 uH; I=1 A,6.71892497,A_pp,CCM_min=3.3595 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=1.0 V; f=300 kHz; L=0.47 uH; I=3 A,6.71892497,A_pp,CCM_min=3.3595 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=1.0 V; f=300 kHz; L=0.47 uH; I=10 A,6.71892497,A_pp,CCM_min=3.3595 A,ideal Ipeak=13.359 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=300 kHz; L=2.2 uH; I=1 A,1.4354067,A_pp,CCM_min=0.7177 A,ideal Ipeak=1.7177 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=300 kHz; L=2.2 uH; I=3 A,1.4354067,A_pp,CCM_min=0.7177 A,ideal Ipeak=3.7177 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=300 kHz; L=2.2 uH; I=10 A,1.4354067,A_pp,CCM_min=0.7177 A,ideal Ipeak=10.718 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=300 kHz; L=3.3 uH; I=1 A,0.956937799,A_pp,CCM_min=0.47847 A,ideal Ipeak=1.4785 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=300 kHz; L=3.3 uH; I=3 A,0.956937799,A_pp,CCM_min=0.47847 A,ideal Ipeak=3.4785 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=300 kHz; L=3.3 uH; I=10 A,0.956937799,A_pp,CCM_min=0.47847 A,ideal Ipeak=10.478 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=300 kHz; L=22 uH; I=1 A,0.14354067,A_pp,CCM_min=0.07177 A,ideal Ipeak=1.0718 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=300 kHz; L=22 uH; I=3 A,0.14354067,A_pp,CCM_min=0.07177 A,ideal Ipeak=3.0718 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=300 kHz; L=22 uH; I=10 A,0.14354067,A_pp,CCM_min=0.07177 A,ideal Ipeak=10.072 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=500 kHz; L=0.45 uH; I=1 A,4.21052632,A_pp,CCM_min=2.1053 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=1.0 V; f=500 kHz; L=0.45 uH; I=3 A,4.21052632,A_pp,CCM_min=2.1053 A,ideal Ipeak=5.1053 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=500 kHz; L=0.45 uH; I=10 A,4.21052632,A_pp,CCM_min=2.1053 A,ideal Ipeak=12.105 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=500 kHz; L=0.47 uH; I=1 A,4.03135498,A_pp,CCM_min=2.0157 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=1.0 V; f=500 kHz; L=0.47 uH; I=3 A,4.03135498,A_pp,CCM_min=2.0157 A,ideal Ipeak=5.0157 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=500 kHz; L=0.47 uH; I=10 A,4.03135498,A_pp,CCM_min=2.0157 A,ideal Ipeak=12.016 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=500 kHz; L=2.2 uH; I=1 A,0.861244019,A_pp,CCM_min=0.43062 A,ideal Ipeak=1.4306 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=500 kHz; L=2.2 uH; I=3 A,0.861244019,A_pp,CCM_min=0.43062 A,ideal Ipeak=3.4306 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=500 kHz; L=2.2 uH; I=10 A,0.861244019,A_pp,CCM_min=0.43062 A,ideal Ipeak=10.431 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=500 kHz; L=3.3 uH; I=1 A,0.574162679,A_pp,CCM_min=0.28708 A,ideal Ipeak=1.2871 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=500 kHz; L=3.3 uH; I=3 A,0.574162679,A_pp,CCM_min=0.28708 A,ideal Ipeak=3.2871 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=500 kHz; L=3.3 uH; I=10 A,0.574162679,A_pp,CCM_min=0.28708 A,ideal Ipeak=10.287 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=500 kHz; L=22 uH; I=1 A,0.0861244019,A_pp,CCM_min=0.043062 A,ideal Ipeak=1.0431 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=500 kHz; L=22 uH; I=3 A,0.0861244019,A_pp,CCM_min=0.043062 A,ideal Ipeak=3.0431 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=500 kHz; L=22 uH; I=10 A,0.0861244019,A_pp,CCM_min=0.043062 A,ideal Ipeak=10.043 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=600 kHz; L=0.45 uH; I=1 A,3.50877193,A_pp,CCM_min=1.7544 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=1.0 V; f=600 kHz; L=0.45 uH; I=3 A,3.50877193,A_pp,CCM_min=1.7544 A,ideal Ipeak=4.7544 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=600 kHz; L=0.45 uH; I=10 A,3.50877193,A_pp,CCM_min=1.7544 A,ideal Ipeak=11.754 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=600 kHz; L=0.47 uH; I=1 A,3.35946249,A_pp,CCM_min=1.6797 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=1.0 V; f=600 kHz; L=0.47 uH; I=3 A,3.35946249,A_pp,CCM_min=1.6797 A,ideal Ipeak=4.6797 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=600 kHz; L=0.47 uH; I=10 A,3.35946249,A_pp,CCM_min=1.6797 A,ideal Ipeak=11.68 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=600 kHz; L=2.2 uH; I=1 A,0.717703349,A_pp,CCM_min=0.35885 A,ideal Ipeak=1.3589 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=600 kHz; L=2.2 uH; I=3 A,0.717703349,A_pp,CCM_min=0.35885 A,ideal Ipeak=3.3589 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=600 kHz; L=2.2 uH; I=10 A,0.717703349,A_pp,CCM_min=0.35885 A,ideal Ipeak=10.359 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=600 kHz; L=3.3 uH; I=1 A,0.4784689,A_pp,CCM_min=0.23923 A,ideal Ipeak=1.2392 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=600 kHz; L=3.3 uH; I=3 A,0.4784689,A_pp,CCM_min=0.23923 A,ideal Ipeak=3.2392 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=600 kHz; L=3.3 uH; I=10 A,0.4784689,A_pp,CCM_min=0.23923 A,ideal Ipeak=10.239 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=600 kHz; L=22 uH; I=1 A,0.0717703349,A_pp,CCM_min=0.035885 A,ideal Ipeak=1.0359 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=600 kHz; L=22 uH; I=3 A,0.0717703349,A_pp,CCM_min=0.035885 A,ideal Ipeak=3.0359 A; no saturation check
+inductor,Vin=19 V; Vo=1.0 V; f=600 kHz; L=22 uH; I=10 A,0.0717703349,A_pp,CCM_min=0.035885 A,ideal Ipeak=10.036 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=300 kHz; L=0.45 uH; I=1 A,8.32748538,A_pp,CCM_min=4.1637 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=1.2 V; f=300 kHz; L=0.45 uH; I=3 A,8.32748538,A_pp,CCM_min=4.1637 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=1.2 V; f=300 kHz; L=0.45 uH; I=10 A,8.32748538,A_pp,CCM_min=4.1637 A,ideal Ipeak=14.164 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=300 kHz; L=0.47 uH; I=1 A,7.9731243,A_pp,CCM_min=3.9866 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=1.2 V; f=300 kHz; L=0.47 uH; I=3 A,7.9731243,A_pp,CCM_min=3.9866 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=1.2 V; f=300 kHz; L=0.47 uH; I=10 A,7.9731243,A_pp,CCM_min=3.9866 A,ideal Ipeak=13.987 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=300 kHz; L=2.2 uH; I=1 A,1.70334928,A_pp,CCM_min=0.85167 A,ideal Ipeak=1.8517 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=300 kHz; L=2.2 uH; I=3 A,1.70334928,A_pp,CCM_min=0.85167 A,ideal Ipeak=3.8517 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=300 kHz; L=2.2 uH; I=10 A,1.70334928,A_pp,CCM_min=0.85167 A,ideal Ipeak=10.852 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=300 kHz; L=3.3 uH; I=1 A,1.13556619,A_pp,CCM_min=0.56778 A,ideal Ipeak=1.5678 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=300 kHz; L=3.3 uH; I=3 A,1.13556619,A_pp,CCM_min=0.56778 A,ideal Ipeak=3.5678 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=300 kHz; L=3.3 uH; I=10 A,1.13556619,A_pp,CCM_min=0.56778 A,ideal Ipeak=10.568 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=300 kHz; L=22 uH; I=1 A,0.170334928,A_pp,CCM_min=0.085167 A,ideal Ipeak=1.0852 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=300 kHz; L=22 uH; I=3 A,0.170334928,A_pp,CCM_min=0.085167 A,ideal Ipeak=3.0852 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=300 kHz; L=22 uH; I=10 A,0.170334928,A_pp,CCM_min=0.085167 A,ideal Ipeak=10.085 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=500 kHz; L=0.45 uH; I=1 A,4.99649123,A_pp,CCM_min=2.4982 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=1.2 V; f=500 kHz; L=0.45 uH; I=3 A,4.99649123,A_pp,CCM_min=2.4982 A,ideal Ipeak=5.4982 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=500 kHz; L=0.45 uH; I=10 A,4.99649123,A_pp,CCM_min=2.4982 A,ideal Ipeak=12.498 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=500 kHz; L=0.47 uH; I=1 A,4.78387458,A_pp,CCM_min=2.3919 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=1.2 V; f=500 kHz; L=0.47 uH; I=3 A,4.78387458,A_pp,CCM_min=2.3919 A,ideal Ipeak=5.3919 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=500 kHz; L=0.47 uH; I=10 A,4.78387458,A_pp,CCM_min=2.3919 A,ideal Ipeak=12.392 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=500 kHz; L=2.2 uH; I=1 A,1.02200957,A_pp,CCM_min=0.511 A,ideal Ipeak=1.511 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=500 kHz; L=2.2 uH; I=3 A,1.02200957,A_pp,CCM_min=0.511 A,ideal Ipeak=3.511 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=500 kHz; L=2.2 uH; I=10 A,1.02200957,A_pp,CCM_min=0.511 A,ideal Ipeak=10.511 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=500 kHz; L=3.3 uH; I=1 A,0.681339713,A_pp,CCM_min=0.34067 A,ideal Ipeak=1.3407 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=500 kHz; L=3.3 uH; I=3 A,0.681339713,A_pp,CCM_min=0.34067 A,ideal Ipeak=3.3407 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=500 kHz; L=3.3 uH; I=10 A,0.681339713,A_pp,CCM_min=0.34067 A,ideal Ipeak=10.341 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=500 kHz; L=22 uH; I=1 A,0.102200957,A_pp,CCM_min=0.0511 A,ideal Ipeak=1.0511 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=500 kHz; L=22 uH; I=3 A,0.102200957,A_pp,CCM_min=0.0511 A,ideal Ipeak=3.0511 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=500 kHz; L=22 uH; I=10 A,0.102200957,A_pp,CCM_min=0.0511 A,ideal Ipeak=10.051 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=600 kHz; L=0.45 uH; I=1 A,4.16374269,A_pp,CCM_min=2.0819 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=1.2 V; f=600 kHz; L=0.45 uH; I=3 A,4.16374269,A_pp,CCM_min=2.0819 A,ideal Ipeak=5.0819 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=600 kHz; L=0.45 uH; I=10 A,4.16374269,A_pp,CCM_min=2.0819 A,ideal Ipeak=12.082 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=600 kHz; L=0.47 uH; I=1 A,3.98656215,A_pp,CCM_min=1.9933 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=1.2 V; f=600 kHz; L=0.47 uH; I=3 A,3.98656215,A_pp,CCM_min=1.9933 A,ideal Ipeak=4.9933 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=600 kHz; L=0.47 uH; I=10 A,3.98656215,A_pp,CCM_min=1.9933 A,ideal Ipeak=11.993 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=600 kHz; L=2.2 uH; I=1 A,0.851674641,A_pp,CCM_min=0.42584 A,ideal Ipeak=1.4258 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=600 kHz; L=2.2 uH; I=3 A,0.851674641,A_pp,CCM_min=0.42584 A,ideal Ipeak=3.4258 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=600 kHz; L=2.2 uH; I=10 A,0.851674641,A_pp,CCM_min=0.42584 A,ideal Ipeak=10.426 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=600 kHz; L=3.3 uH; I=1 A,0.567783094,A_pp,CCM_min=0.28389 A,ideal Ipeak=1.2839 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=600 kHz; L=3.3 uH; I=3 A,0.567783094,A_pp,CCM_min=0.28389 A,ideal Ipeak=3.2839 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=600 kHz; L=3.3 uH; I=10 A,0.567783094,A_pp,CCM_min=0.28389 A,ideal Ipeak=10.284 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=600 kHz; L=22 uH; I=1 A,0.0851674641,A_pp,CCM_min=0.042584 A,ideal Ipeak=1.0426 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=600 kHz; L=22 uH; I=3 A,0.0851674641,A_pp,CCM_min=0.042584 A,ideal Ipeak=3.0426 A; no saturation check
+inductor,Vin=19 V; Vo=1.2 V; f=600 kHz; L=22 uH; I=10 A,0.0851674641,A_pp,CCM_min=0.042584 A,ideal Ipeak=10.043 A; no saturation check
+inductor,Vin=19 V; Vo=3.3 V; f=300 kHz; L=0.45 uH; I=1 A,20.1988304,A_pp,CCM_min=10.099 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=3.3 V; f=300 kHz; L=0.45 uH; I=3 A,20.1988304,A_pp,CCM_min=10.099 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=3.3 V; f=300 kHz; L=0.45 uH; I=10 A,20.1988304,A_pp,CCM_min=10.099 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=3.3 V; f=300 kHz; L=0.47 uH; I=1 A,19.3393057,A_pp,CCM_min=9.6697 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=3.3 V; f=300 kHz; L=0.47 uH; I=3 A,19.3393057,A_pp,CCM_min=9.6697 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=3.3 V; f=300 kHz; L=0.47 uH; I=10 A,19.3393057,A_pp,CCM_min=9.6697 A,ideal Ipeak=19.67 A; no saturation check
+inductor,Vin=19 V; Vo=3.3 V; f=300 kHz; L=2.2 uH; I=1 A,4.13157895,A_pp,CCM_min=2.0658 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=3.3 V; f=300 kHz; L=2.2 uH; I=3 A,4.13157895,A_pp,CCM_min=2.0658 A,ideal Ipeak=5.0658 A; no saturation check
+inductor,Vin=19 V; Vo=3.3 V; f=300 kHz; L=2.2 uH; I=10 A,4.13157895,A_pp,CCM_min=2.0658 A,ideal Ipeak=12.066 A; no saturation check
+inductor,Vin=19 V; Vo=3.3 V; f=300 kHz; L=3.3 uH; I=1 A,2.75438596,A_pp,CCM_min=1.3772 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=3.3 V; f=300 kHz; L=3.3 uH; I=3 A,2.75438596,A_pp,CCM_min=1.3772 A,ideal Ipeak=4.3772 A; no saturation check
+inductor,Vin=19 V; Vo=3.3 V; f=300 kHz; L=3.3 uH; I=10 A,2.75438596,A_pp,CCM_min=1.3772 A,ideal Ipeak=11.377 A; no saturation check
+inductor,Vin=19 V; Vo=3.3 V; f=300 kHz; L=22 uH; I=1 A,0.413157895,A_pp,CCM_min=0.20658 A,ideal Ipeak=1.2066 A; no saturation check
+inductor,Vin=19 V; Vo=3.3 V; f=300 kHz; L=22 uH; I=3 A,0.413157895,A_pp,CCM_min=0.20658 A,ideal Ipeak=3.2066 A; no saturation check
+inductor,Vin=19 V; Vo=3.3 V; f=300 kHz; L=22 uH; I=10 A,0.413157895,A_pp,CCM_min=0.20658 A,ideal Ipeak=10.207 A; no saturation check
+inductor,Vin=19 V; Vo=3.3 V; f=500 kHz; L=0.45 uH; I=1 A,12.1192982,A_pp,CCM_min=6.0596 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=3.3 V; f=500 kHz; L=0.45 uH; I=3 A,12.1192982,A_pp,CCM_min=6.0596 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=3.3 V; f=500 kHz; L=0.45 uH; I=10 A,12.1192982,A_pp,CCM_min=6.0596 A,ideal Ipeak=16.06 A; no saturation check
+inductor,Vin=19 V; Vo=3.3 V; f=500 kHz; L=0.47 uH; I=1 A,11.6035834,A_pp,CCM_min=5.8018 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=3.3 V; f=500 kHz; L=0.47 uH; I=3 A,11.6035834,A_pp,CCM_min=5.8018 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=3.3 V; f=500 kHz; L=0.47 uH; I=10 A,11.6035834,A_pp,CCM_min=5.8018 A,ideal Ipeak=15.802 A; no saturation check
+inductor,Vin=19 V; Vo=3.3 V; f=500 kHz; L=2.2 uH; I=1 A,2.47894737,A_pp,CCM_min=1.2395 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=3.3 V; f=500 kHz; L=2.2 uH; I=3 A,2.47894737,A_pp,CCM_min=1.2395 A,ideal Ipeak=4.2395 A; no saturation check
+inductor,Vin=19 V; Vo=3.3 V; f=500 kHz; L=2.2 uH; I=10 A,2.47894737,A_pp,CCM_min=1.2395 A,ideal Ipeak=11.239 A; no saturation check
+inductor,Vin=19 V; Vo=3.3 V; f=500 kHz; L=3.3 uH; I=1 A,1.65263158,A_pp,CCM_min=0.82632 A,ideal Ipeak=1.8263 A; no saturation check
+inductor,Vin=19 V; Vo=3.3 V; f=500 kHz; L=3.3 uH; I=3 A,1.65263158,A_pp,CCM_min=0.82632 A,ideal Ipeak=3.8263 A; no saturation check
+inductor,Vin=19 V; Vo=3.3 V; f=500 kHz; L=3.3 uH; I=10 A,1.65263158,A_pp,CCM_min=0.82632 A,ideal Ipeak=10.826 A; no saturation check
+inductor,Vin=19 V; Vo=3.3 V; f=500 kHz; L=22 uH; I=1 A,0.247894737,A_pp,CCM_min=0.12395 A,ideal Ipeak=1.1239 A; no saturation check
+inductor,Vin=19 V; Vo=3.3 V; f=500 kHz; L=22 uH; I=3 A,0.247894737,A_pp,CCM_min=0.12395 A,ideal Ipeak=3.1239 A; no saturation check
+inductor,Vin=19 V; Vo=3.3 V; f=500 kHz; L=22 uH; I=10 A,0.247894737,A_pp,CCM_min=0.12395 A,ideal Ipeak=10.124 A; no saturation check
+inductor,Vin=19 V; Vo=3.3 V; f=600 kHz; L=0.45 uH; I=1 A,10.0994152,A_pp,CCM_min=5.0497 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=3.3 V; f=600 kHz; L=0.45 uH; I=3 A,10.0994152,A_pp,CCM_min=5.0497 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=3.3 V; f=600 kHz; L=0.45 uH; I=10 A,10.0994152,A_pp,CCM_min=5.0497 A,ideal Ipeak=15.05 A; no saturation check
+inductor,Vin=19 V; Vo=3.3 V; f=600 kHz; L=0.47 uH; I=1 A,9.66965286,A_pp,CCM_min=4.8348 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=3.3 V; f=600 kHz; L=0.47 uH; I=3 A,9.66965286,A_pp,CCM_min=4.8348 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=3.3 V; f=600 kHz; L=0.47 uH; I=10 A,9.66965286,A_pp,CCM_min=4.8348 A,ideal Ipeak=14.835 A; no saturation check
+inductor,Vin=19 V; Vo=3.3 V; f=600 kHz; L=2.2 uH; I=1 A,2.06578947,A_pp,CCM_min=1.0329 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=3.3 V; f=600 kHz; L=2.2 uH; I=3 A,2.06578947,A_pp,CCM_min=1.0329 A,ideal Ipeak=4.0329 A; no saturation check
+inductor,Vin=19 V; Vo=3.3 V; f=600 kHz; L=2.2 uH; I=10 A,2.06578947,A_pp,CCM_min=1.0329 A,ideal Ipeak=11.033 A; no saturation check
+inductor,Vin=19 V; Vo=3.3 V; f=600 kHz; L=3.3 uH; I=1 A,1.37719298,A_pp,CCM_min=0.6886 A,ideal Ipeak=1.6886 A; no saturation check
+inductor,Vin=19 V; Vo=3.3 V; f=600 kHz; L=3.3 uH; I=3 A,1.37719298,A_pp,CCM_min=0.6886 A,ideal Ipeak=3.6886 A; no saturation check
+inductor,Vin=19 V; Vo=3.3 V; f=600 kHz; L=3.3 uH; I=10 A,1.37719298,A_pp,CCM_min=0.6886 A,ideal Ipeak=10.689 A; no saturation check
+inductor,Vin=19 V; Vo=3.3 V; f=600 kHz; L=22 uH; I=1 A,0.206578947,A_pp,CCM_min=0.10329 A,ideal Ipeak=1.1033 A; no saturation check
+inductor,Vin=19 V; Vo=3.3 V; f=600 kHz; L=22 uH; I=3 A,0.206578947,A_pp,CCM_min=0.10329 A,ideal Ipeak=3.1033 A; no saturation check
+inductor,Vin=19 V; Vo=3.3 V; f=600 kHz; L=22 uH; I=10 A,0.206578947,A_pp,CCM_min=0.10329 A,ideal Ipeak=10.103 A; no saturation check
+inductor,Vin=19 V; Vo=5 V; f=300 kHz; L=0.45 uH; I=1 A,27.2904483,A_pp,CCM_min=13.645 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=5 V; f=300 kHz; L=0.45 uH; I=3 A,27.2904483,A_pp,CCM_min=13.645 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=5 V; f=300 kHz; L=0.45 uH; I=10 A,27.2904483,A_pp,CCM_min=13.645 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=5 V; f=300 kHz; L=0.47 uH; I=1 A,26.1291527,A_pp,CCM_min=13.065 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=5 V; f=300 kHz; L=0.47 uH; I=3 A,26.1291527,A_pp,CCM_min=13.065 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=5 V; f=300 kHz; L=0.47 uH; I=10 A,26.1291527,A_pp,CCM_min=13.065 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=5 V; f=300 kHz; L=2.2 uH; I=1 A,5.58213716,A_pp,CCM_min=2.7911 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=5 V; f=300 kHz; L=2.2 uH; I=3 A,5.58213716,A_pp,CCM_min=2.7911 A,ideal Ipeak=5.7911 A; no saturation check
+inductor,Vin=19 V; Vo=5 V; f=300 kHz; L=2.2 uH; I=10 A,5.58213716,A_pp,CCM_min=2.7911 A,ideal Ipeak=12.791 A; no saturation check
+inductor,Vin=19 V; Vo=5 V; f=300 kHz; L=3.3 uH; I=1 A,3.72142477,A_pp,CCM_min=1.8607 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=5 V; f=300 kHz; L=3.3 uH; I=3 A,3.72142477,A_pp,CCM_min=1.8607 A,ideal Ipeak=4.8607 A; no saturation check
+inductor,Vin=19 V; Vo=5 V; f=300 kHz; L=3.3 uH; I=10 A,3.72142477,A_pp,CCM_min=1.8607 A,ideal Ipeak=11.861 A; no saturation check
+inductor,Vin=19 V; Vo=5 V; f=300 kHz; L=22 uH; I=1 A,0.558213716,A_pp,CCM_min=0.27911 A,ideal Ipeak=1.2791 A; no saturation check
+inductor,Vin=19 V; Vo=5 V; f=300 kHz; L=22 uH; I=3 A,0.558213716,A_pp,CCM_min=0.27911 A,ideal Ipeak=3.2791 A; no saturation check
+inductor,Vin=19 V; Vo=5 V; f=300 kHz; L=22 uH; I=10 A,0.558213716,A_pp,CCM_min=0.27911 A,ideal Ipeak=10.279 A; no saturation check
+inductor,Vin=19 V; Vo=5 V; f=500 kHz; L=0.45 uH; I=1 A,16.374269,A_pp,CCM_min=8.1871 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=5 V; f=500 kHz; L=0.45 uH; I=3 A,16.374269,A_pp,CCM_min=8.1871 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=5 V; f=500 kHz; L=0.45 uH; I=10 A,16.374269,A_pp,CCM_min=8.1871 A,ideal Ipeak=18.187 A; no saturation check
+inductor,Vin=19 V; Vo=5 V; f=500 kHz; L=0.47 uH; I=1 A,15.6774916,A_pp,CCM_min=7.8387 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=5 V; f=500 kHz; L=0.47 uH; I=3 A,15.6774916,A_pp,CCM_min=7.8387 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=5 V; f=500 kHz; L=0.47 uH; I=10 A,15.6774916,A_pp,CCM_min=7.8387 A,ideal Ipeak=17.839 A; no saturation check
+inductor,Vin=19 V; Vo=5 V; f=500 kHz; L=2.2 uH; I=1 A,3.3492823,A_pp,CCM_min=1.6746 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=5 V; f=500 kHz; L=2.2 uH; I=3 A,3.3492823,A_pp,CCM_min=1.6746 A,ideal Ipeak=4.6746 A; no saturation check
+inductor,Vin=19 V; Vo=5 V; f=500 kHz; L=2.2 uH; I=10 A,3.3492823,A_pp,CCM_min=1.6746 A,ideal Ipeak=11.675 A; no saturation check
+inductor,Vin=19 V; Vo=5 V; f=500 kHz; L=3.3 uH; I=1 A,2.23285486,A_pp,CCM_min=1.1164 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=5 V; f=500 kHz; L=3.3 uH; I=3 A,2.23285486,A_pp,CCM_min=1.1164 A,ideal Ipeak=4.1164 A; no saturation check
+inductor,Vin=19 V; Vo=5 V; f=500 kHz; L=3.3 uH; I=10 A,2.23285486,A_pp,CCM_min=1.1164 A,ideal Ipeak=11.116 A; no saturation check
+inductor,Vin=19 V; Vo=5 V; f=500 kHz; L=22 uH; I=1 A,0.33492823,A_pp,CCM_min=0.16746 A,ideal Ipeak=1.1675 A; no saturation check
+inductor,Vin=19 V; Vo=5 V; f=500 kHz; L=22 uH; I=3 A,0.33492823,A_pp,CCM_min=0.16746 A,ideal Ipeak=3.1675 A; no saturation check
+inductor,Vin=19 V; Vo=5 V; f=500 kHz; L=22 uH; I=10 A,0.33492823,A_pp,CCM_min=0.16746 A,ideal Ipeak=10.167 A; no saturation check
+inductor,Vin=19 V; Vo=5 V; f=600 kHz; L=0.45 uH; I=1 A,13.6452242,A_pp,CCM_min=6.8226 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=5 V; f=600 kHz; L=0.45 uH; I=3 A,13.6452242,A_pp,CCM_min=6.8226 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=5 V; f=600 kHz; L=0.45 uH; I=10 A,13.6452242,A_pp,CCM_min=6.8226 A,ideal Ipeak=16.823 A; no saturation check
+inductor,Vin=19 V; Vo=5 V; f=600 kHz; L=0.47 uH; I=1 A,13.0645763,A_pp,CCM_min=6.5323 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=5 V; f=600 kHz; L=0.47 uH; I=3 A,13.0645763,A_pp,CCM_min=6.5323 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=5 V; f=600 kHz; L=0.47 uH; I=10 A,13.0645763,A_pp,CCM_min=6.5323 A,ideal Ipeak=16.532 A; no saturation check
+inductor,Vin=19 V; Vo=5 V; f=600 kHz; L=2.2 uH; I=1 A,2.79106858,A_pp,CCM_min=1.3955 A,CCM not self-consistent
+inductor,Vin=19 V; Vo=5 V; f=600 kHz; L=2.2 uH; I=3 A,2.79106858,A_pp,CCM_min=1.3955 A,ideal Ipeak=4.3955 A; no saturation check
+inductor,Vin=19 V; Vo=5 V; f=600 kHz; L=2.2 uH; I=10 A,2.79106858,A_pp,CCM_min=1.3955 A,ideal Ipeak=11.396 A; no saturation check
+inductor,Vin=19 V; Vo=5 V; f=600 kHz; L=3.3 uH; I=1 A,1.86071239,A_pp,CCM_min=0.93036 A,ideal Ipeak=1.9304 A; no saturation check
+inductor,Vin=19 V; Vo=5 V; f=600 kHz; L=3.3 uH; I=3 A,1.86071239,A_pp,CCM_min=0.93036 A,ideal Ipeak=3.9304 A; no saturation check
+inductor,Vin=19 V; Vo=5 V; f=600 kHz; L=3.3 uH; I=10 A,1.86071239,A_pp,CCM_min=0.93036 A,ideal Ipeak=10.93 A; no saturation check
+inductor,Vin=19 V; Vo=5 V; f=600 kHz; L=22 uH; I=1 A,0.279106858,A_pp,CCM_min=0.13955 A,ideal Ipeak=1.1396 A; no saturation check
+inductor,Vin=19 V; Vo=5 V; f=600 kHz; L=22 uH; I=3 A,0.279106858,A_pp,CCM_min=0.13955 A,ideal Ipeak=3.1396 A; no saturation check
+inductor,Vin=19 V; Vo=5 V; f=600 kHz; L=22 uH; I=10 A,0.279106858,A_pp,CCM_min=0.13955 A,ideal Ipeak=10.14 A; no saturation check
+bootstrap,Qg=5.2 nC; Ceff=0.01 uF,0.52,V_droop,,"lower bound; Qg conditional, no refresh/UVLO check"
+bootstrap,Qg=5.2 nC; Ceff=0.047 uF,0.110638298,V_droop,,"lower bound; Qg conditional, no refresh/UVLO check"
+bootstrap,Qg=5.2 nC; Ceff=0.1 uF,0.052,V_droop,,"lower bound; Qg conditional, no refresh/UVLO check"
+bootstrap,Qg=5.2 nC; Ceff=0.22 uF,0.0236363636,V_droop,,"lower bound; Qg conditional, no refresh/UVLO check"
+bootstrap,Qg=5.2 nC; Ceff=1 uF,0.0052,V_droop,,"lower bound; Qg conditional, no refresh/UVLO check"
+bootstrap,Qg=12.2 nC; Ceff=0.01 uF,1.22,V_droop,,"lower bound; Qg conditional, no refresh/UVLO check"
+bootstrap,Qg=12.2 nC; Ceff=0.047 uF,0.259574468,V_droop,,"lower bound; Qg conditional, no refresh/UVLO check"
+bootstrap,Qg=12.2 nC; Ceff=0.1 uF,0.122,V_droop,,"lower bound; Qg conditional, no refresh/UVLO check"
+bootstrap,Qg=12.2 nC; Ceff=0.22 uF,0.0554545455,V_droop,,"lower bound; Qg conditional, no refresh/UVLO check"
+bootstrap,Qg=12.2 nC; Ceff=1 uF,0.0122,V_droop,,"lower bound; Qg conditional, no refresh/UVLO check"
+bootstrap,Qg=24 nC; Ceff=0.01 uF,2.4,V_droop,,"lower bound; Qg conditional, no refresh/UVLO check"
+bootstrap,Qg=24 nC; Ceff=0.047 uF,0.510638298,V_droop,,"lower bound; Qg conditional, no refresh/UVLO check"
+bootstrap,Qg=24 nC; Ceff=0.1 uF,0.24,V_droop,,"lower bound; Qg conditional, no refresh/UVLO check"
+bootstrap,Qg=24 nC; Ceff=0.22 uF,0.109090909,V_droop,,"lower bound; Qg conditional, no refresh/UVLO check"
+bootstrap,Qg=24 nC; Ceff=1 uF,0.024,V_droop,,"lower bound; Qg conditional, no refresh/UVLO check"
+snubber,V_swing=12 V; C=100 pF; f=300 kHz,0.00432,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=12 V; C=100 pF; f=500 kHz,0.0072,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=12 V; C=100 pF; f=600 kHz,0.00864,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=12 V; C=470 pF; f=300 kHz,0.020304,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=12 V; C=470 pF; f=500 kHz,0.03384,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=12 V; C=470 pF; f=600 kHz,0.040608,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=12 V; C=1000 pF; f=300 kHz,0.0432,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=12 V; C=1000 pF; f=500 kHz,0.072,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=12 V; C=1000 pF; f=600 kHz,0.0864,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=12 V; C=10000 pF; f=300 kHz,0.432,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=12 V; C=10000 pF; f=500 kHz,0.72,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=12 V; C=10000 pF; f=600 kHz,0.864,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=12 V; C=100000 pF; f=300 kHz,4.32,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=12 V; C=100000 pF; f=500 kHz,7.2,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=12 V; C=100000 pF; f=600 kHz,8.64,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=12 V; C=1000000 pF; f=300 kHz,43.2,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=12 V; C=1000000 pF; f=500 kHz,72,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=12 V; C=1000000 pF; f=600 kHz,86.4,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=19 V; C=100 pF; f=300 kHz,0.01083,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=19 V; C=100 pF; f=500 kHz,0.01805,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=19 V; C=100 pF; f=600 kHz,0.02166,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=19 V; C=470 pF; f=300 kHz,0.050901,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=19 V; C=470 pF; f=500 kHz,0.084835,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=19 V; C=470 pF; f=600 kHz,0.101802,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=19 V; C=1000 pF; f=300 kHz,0.1083,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=19 V; C=1000 pF; f=500 kHz,0.1805,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=19 V; C=1000 pF; f=600 kHz,0.2166,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=19 V; C=10000 pF; f=300 kHz,1.083,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=19 V; C=10000 pF; f=500 kHz,1.805,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=19 V; C=10000 pF; f=600 kHz,2.166,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=19 V; C=100000 pF; f=300 kHz,10.83,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=19 V; C=100000 pF; f=500 kHz,18.05,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=19 V; C=100000 pF; f=600 kHz,21.66,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=19 V; C=1000000 pF; f=300 kHz,108.3,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=19 V; C=1000000 pF; f=500 kHz,180.5,W,,complete swing and charge/discharge each cycle only
+snubber,V_swing=19 V; C=1000000 pF; f=600 kHz,216.6,W,,complete swing and charge/discharge each cycle only
+output_transient,Ceff=0.1 uF; Istep=1 A; duration=1 us,10,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=0.1 uF; Istep=1 A; duration=10 us,100,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=0.1 uF; Istep=1 A; duration=100 us,1000,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=0.1 uF; Istep=3 A; duration=1 us,30,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=0.1 uF; Istep=3 A; duration=10 us,300,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=0.1 uF; Istep=3 A; duration=100 us,3000,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=0.1 uF; Istep=10 A; duration=1 us,100,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=0.1 uF; Istep=10 A; duration=10 us,1000,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=0.1 uF; Istep=10 A; duration=100 us,10000,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=1 uF; Istep=1 A; duration=1 us,1,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=1 uF; Istep=1 A; duration=10 us,10,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=1 uF; Istep=1 A; duration=100 us,100,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=1 uF; Istep=3 A; duration=1 us,3,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=1 uF; Istep=3 A; duration=10 us,30,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=1 uF; Istep=3 A; duration=100 us,300,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=1 uF; Istep=10 A; duration=1 us,10,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=1 uF; Istep=10 A; duration=10 us,100,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=1 uF; Istep=10 A; duration=100 us,1000,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=4.7 uF; Istep=1 A; duration=1 us,0.212765957,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=4.7 uF; Istep=1 A; duration=10 us,2.12765957,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=4.7 uF; Istep=1 A; duration=100 us,21.2765957,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=4.7 uF; Istep=3 A; duration=1 us,0.638297872,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=4.7 uF; Istep=3 A; duration=10 us,6.38297872,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=4.7 uF; Istep=3 A; duration=100 us,63.8297872,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=4.7 uF; Istep=10 A; duration=1 us,2.12765957,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=4.7 uF; Istep=10 A; duration=10 us,21.2765957,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=4.7 uF; Istep=10 A; duration=100 us,212.765957,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=10 uF; Istep=1 A; duration=1 us,0.1,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=10 uF; Istep=1 A; duration=10 us,1,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=10 uF; Istep=1 A; duration=100 us,10,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=10 uF; Istep=3 A; duration=1 us,0.3,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=10 uF; Istep=3 A; duration=10 us,3,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=10 uF; Istep=3 A; duration=100 us,30,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=10 uF; Istep=10 A; duration=1 us,1,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=10 uF; Istep=10 A; duration=10 us,10,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=10 uF; Istep=10 A; duration=100 us,100,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=22 uF; Istep=1 A; duration=1 us,0.0454545455,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=22 uF; Istep=1 A; duration=10 us,0.454545455,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=22 uF; Istep=1 A; duration=100 us,4.54545455,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=22 uF; Istep=3 A; duration=1 us,0.136363636,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=22 uF; Istep=3 A; duration=10 us,1.36363636,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=22 uF; Istep=3 A; duration=100 us,13.6363636,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=22 uF; Istep=10 A; duration=1 us,0.454545455,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=22 uF; Istep=10 A; duration=10 us,4.54545455,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=22 uF; Istep=10 A; duration=100 us,45.4545455,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=560 uF; Istep=1 A; duration=1 us,0.00178571429,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=560 uF; Istep=1 A; duration=10 us,0.0178571429,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=560 uF; Istep=1 A; duration=100 us,0.178571429,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=560 uF; Istep=3 A; duration=1 us,0.00535714286,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=560 uF; Istep=3 A; duration=10 us,0.0535714286,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=560 uF; Istep=3 A; duration=100 us,0.535714286,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=560 uF; Istep=10 A; duration=1 us,0.0178571429,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=560 uF; Istep=10 A; duration=10 us,0.178571429,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=560 uF; Istep=10 A; duration=100 us,1.78571429,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=1120 uF; Istep=1 A; duration=1 us,0.000892857143,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=1120 uF; Istep=1 A; duration=10 us,0.00892857143,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=1120 uF; Istep=1 A; duration=100 us,0.0892857143,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=1120 uF; Istep=3 A; duration=1 us,0.00267857143,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=1120 uF; Istep=3 A; duration=10 us,0.0267857143,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=1120 uF; Istep=3 A; duration=100 us,0.267857143,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=1120 uF; Istep=10 A; duration=1 us,0.00892857143,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=1120 uF; Istep=10 A; duration=10 us,0.0892857143,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+output_transient,Ceff=1120 uF; Istep=10 A; duration=100 us,0.892857143,V,,"constant deficit assumption; large droop model breakdown, ignore ESR/load response"
+parallel_removal,equal bank N=2; remove one,2,ripple_ratio,,no ESL/current redistribution
+parallel_removal,equal bank N=3; remove one,1.5,ripple_ratio,,no ESL/current redistribution
+parallel_removal,equal bank N=4; remove one,1.33333333,ripple_ratio,,no ESL/current redistribution
+parallel_removal,equal bank N=5; remove one,1.25,ripple_ratio,,no ESL/current redistribution
+resistive_shunt,V=19 V; R=0.01 ohm,1900,A,P=36100 W,"hypothetical linear element, not in-circuit measurement; unrealistic currents source limited"
+resistive_shunt,V=19 V; R=0.02 ohm,950,A,P=18050 W,"hypothetical linear element, not in-circuit measurement; unrealistic currents source limited"
+resistive_shunt,V=19 V; R=100 ohm,0.19,A,P=3.61 W,"hypothetical linear element, not in-circuit measurement; unrealistic currents source limited"
+resistive_shunt,V=19 V; R=1040 ohm,0.0182692308,A,P=0.347115 W,"hypothetical linear element, not in-circuit measurement; unrealistic currents source limited"
+retry,active=1 ms; wait=94 ms,0.0105263158,duty,,arbitrary duration; actual E1 timer unknown
+retry,active=1 ms; wait=500 ms,0.00199600798,duty,,arbitrary duration; actual E1 timer unknown
+retry,active=1 ms; wait=1000 ms,0.000999000999,duty,,arbitrary duration; actual E1 timer unknown
+retry,active=20 ms; wait=94 ms,0.175438596,duty,,arbitrary duration; actual E1 timer unknown
+retry,active=20 ms; wait=500 ms,0.0384615385,duty,,arbitrary duration; actual E1 timer unknown
+retry,active=20 ms; wait=1000 ms,0.0196078431,duty,,arbitrary duration; actual E1 timer unknown
+retry,active=100 ms; wait=94 ms,0.515463918,duty,,arbitrary duration; actual E1 timer unknown
+retry,active=100 ms; wait=500 ms,0.166666667,duty,,arbitrary duration; actual E1 timer unknown
+retry,active=100 ms; wait=1000 ms,0.0909090909,duty,,arbitrary duration; actual E1 timer unknown

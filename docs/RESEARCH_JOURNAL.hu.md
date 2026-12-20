@@ -83,3 +83,9 @@ A fotók alapján megtervezett mérés minden esetben tartalmazza a körülmény
 ## 2026-12-20 — HW-012: differenciáldiagnózis
 
 [HW-012](../research/HW-012/D3313-HW-012-analytical-diagnosis.md) a 61 alkatrészrekord/24 jelölt kapcsolat, fotókorreláció, gyártói és külföldi javítási esetek szintézise. 671 feltételes számítás, négy anchor PASS és 11 külön szerep/hiba jelölt. A bemeneti MLCC csak akkor első szerepjelölt, ha az archív A/B az X01-re és a VIN/GND-re igazolható. A 100 Ω és 0,01–0,02 Ω/OL közötti eltérést nem egyesítjük; eredeti zárlat nem bizonyított. A donor és másodlagos sérülés, downstream védelem külön hipotézis. Nincs konkrét csereérték, fizikai mérés vagy beavatkozás.
+
+
+## 2026-12-20 · [HW-021](../research/HW-021/D3313-HW-021-BOM.md)
+
+62 rekord, ebből 57 képi hely vagy csoport és 5 nem lokalizált jelölt. A korábbi hiányzó X01 helyén most ismeretlen donor van. Az új 062 (IN) jobb vége és a középtű között 0,3 Ω, B és a középtű között OL (200 Ω). A négy R45 mérés B felől történt. A tekercsek folytonossága, X01 értéke és a hiba oka nyitott. A lap maradjon áramtalanítva.
+

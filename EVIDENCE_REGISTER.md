@@ -43,3 +43,15 @@ The 19 December initial diagnostic summary omitted the 5 November direct histori
 | E24 | [HW-008](research/HW-008/D3313-HW-008-correlation-research.md), calculation and 24 candidate edges | INFERRED/OPEN | Alternative converter models; assumed frequencies; no confirmed electrical endpoints. |
 
 HU: A donor értéke, eredeti X01 alkatrész és táphálózata továbbra is nyitott. A 19-i és novemberi méréseket nem minősítettük újra méréssé. Fizikai beavatkozás nem történt.
+
+## HW-009–011 additions (2026-12-20)
+
+| ID | Evidence / Forrás | Class | Limitation / Korlát |
+|---|---|---|---|
+| E25 | [HW-009](research/HW-009/D3313-HW-009-virtual-reconstruction.md), six photographic landmarks and held-out X01, 7.66 px residual | OBS/PHOTO-REGISTRATION | Occupied homologous footprint; cannot prove capacitance or net / nem igazolja az értéket, hálózatot |
+| E26 | HW-009 44 inductor, 14 MOSFET cases and script | MODEL | Conditional, not measured / feltételes |
+| E27 | [HW-010](research/HW-010/D3313-HW-010-constraint-reconstruction.md), PRISM 9189c87 README and published method | METHOD | Two-layer optical pipeline, not E1 buried layers; not executed |
+| E28 | HW-010 ideal CCM, capacitor and resistance calculations | MODEL | Unknown real L/f/load/ESR; historical resistance reports incompatible |
+| E29 | [HW-011](research/HW-011/D3313-HW-011-oem-archive-research.md), K01–K05 Kontron acquisition, EOL PDN, archive metadata | OEM / INDEX | S4/S6 only; E1 transfer not proven; archive file not retrieved |
+| E30 | HW-011 K06–K10 Fujitsu E1x index, system datasheet, Spanish spare catalogue | OEM / DISTRIBUTOR | E100 service part, not electrical BOM |
+| E31 | HW-011 K11 independent 2026 E1 system diagnostic and K12 family wiki | SECONDARY / OBS | Third-party inventory only; PCIe link specific to system, NCT claim not validated on E1 |

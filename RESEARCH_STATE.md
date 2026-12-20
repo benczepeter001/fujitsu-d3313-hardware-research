@@ -49,3 +49,9 @@ M0: collect non-invasive images of the already faulty board (both sides where sa
 6. Did the mSATA fault share a causal mechanism? Treat it as separate until proven otherwise.
 
 No test result in this baseline is a substitute for contemporary instrument evidence. Do not copy all old assistant-generated values as raw observations; use the evidence register.
+
+## Active update — HW-009–011 (2026-12-20) / Aktuális állapot
+
+[HW-009](research/HW-009/D3313-HW-009-virtual-reconstruction.md): six-point registration with independent holdout predicts X01 within 7.66 pixels in the comparison photo; occupied two-terminal footprint is strong visual support, not identified original part or copper connection. 44 inductor and 14 MOSFET scenarios, verification script. [HW-010](research/HW-010/D3313-HW-010-constraint-reconstruction.md): conditional ideal CCM computations and evidence graph method; PRISM source pinned, alpha tool not run. [HW-011](research/HW-011/D3313-HW-011-oem-archive-research.md): 2019 Kontron industrial-board acquisition, S4/S6 2020 PDN, proprietary archive-link metadata, Fujitsu E1x official document IDs, E100 spare-part identifier and independent E1 system inventory. No E1 schematic/boardview, exact layer stack, netlist or X01 value obtained. Earlier RT8179A remains unverified; NCT identification for 002 superseded by HW-007 SCH5627-NS photo. No new physical experiments. Evidence E25–E31.
+
+HU: A fotók alapján erős a helyazonosság, de nem igazolt az áramköri funkció. A Kontron S6 archívuma és a Fujitsu E1x azonosítók a célzott dokumentumkutatás prioritásai. A működő gépek érintetlenek; táp alá helyezés tiltott. A hiányzó eredeti alkatrész és donor értéke továbbra is nyitott.

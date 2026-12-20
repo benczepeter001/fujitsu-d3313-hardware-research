@@ -1,4 +1,12 @@
 # Research state / Kutatási állapot
+
+
+## 2026-12-20 · [HW-021](research/HW-021/D3313-HW-021-BOM.md)
+
+62 rekord, ebből 57 képi hely vagy csoport és 5 nem lokalizált jelölt. A korábbi hiányzó X01 helyén most ismeretlen donor van. Az új 062 (IN) jobb vége és a középtű között 0,3 Ω, B és a középtű között OL (200 Ω). A négy R45 mérés B felől történt. A tekercsek folytonossága, X01 értéke és a hiba oka nyitott. A lap maradjon áramtalanítva.
+
+62 records, including 57 image locations or groups and 5 unlocated candidates. Previously missing X01 now holds an unidentified donor. New 062 (IN) right to jack center measured 0.3 Ω, B to center OL (200 Ω). All four R45 measurements were relative to B. Winding continuity, X01 value and root cause remain open. Keep unpowered.
+
 Baseline: 2026-12-19, v0.1.0 (documentary baseline, not a repair release).
 
 ## 2026-12-20 — Active state / Aktuális kutatási állapot: HW-007 and HW-008

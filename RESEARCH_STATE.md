@@ -1,6 +1,14 @@
 # Research state / Kutatási állapot
 
 
+## [2026-12-20 · HW-023](research/HW-023/D3313-HW-023.md)
+
+HW-023 · A régi A/B hely az X01 környezetébe esik. Az oldalág és a közös tápút hibája eltérő. A padkárosodás és a hibás alkatrész nem igazolt.
+
+HW-023 · Historical A/B maps near X01. A bypass spur differs from a shared feed. Neither pad damage nor a failed device is established.
+
+
+
 ## 2026-12-20 · [HW-021](research/HW-021/D3313-HW-021-BOM.md)
 
 62 rekord, ebből 57 képi hely vagy csoport és 5 nem lokalizált jelölt. A korábbi hiányzó X01 helyén most ismeretlen donor van. Az új 062 (IN) jobb vége és a középtű között 0,3 Ω, B és a középtű között OL (200 Ω). A négy R45 mérés B felől történt. A tekercsek folytonossága, X01 értéke és a hiba oka nyitott. A lap maradjon áramtalanítva.

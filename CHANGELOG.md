@@ -25,3 +25,9 @@ HU: A dokumentáció bővült, javítás nem történt. A feltételezett kapcsol
 - HW-010: mathematical bounds and source-verified optical reconstruction methodology; no software execution or physical model validation.
 - HW-011: manufacturer successor, archive clues, 2020 lifecycle notification, E1 support records, independent GitHub diagnostics and multilingual search.
 - E25–E31, state, source index and both journals updated. No E1 netlist or repair validation. HU: új dokumentált bizonyítékok és korlátok; nincs fizikai beavatkozás.
+
+## 0.4.0 — 2026-12-20 — HW-012 analytical diagnosis
+
+- Four research files: bilingual synthesis, 11 role/fault hypotheses, 671 conditional model rows, standard-library Python reproduction with four numerical anchors.
+- Broadened repair-context search, verified Scribd S-series source and datasheet constraints; negative results documented. E32–E37.
+- X01 candidate input bypass remains conditional; no physical net or replacement rating, no physical experiment. HU: feltételes modell, nem kész javítás.

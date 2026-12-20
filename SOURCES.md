@@ -32,3 +32,7 @@ A gyártói E-változat dokumentációja elsőbbséget élvez. Egy S4/S6 dokumen
 - [HW-011](research/HW-011/D3313-HW-011-oem-archive-research.md) K01–14: OEM Kontron acquisition and S-series PDN, Kontron archived documentation pointer, E1x Fujitsu support indexes, S930 datasheet, Spanish E100 catalogue, independent S930 system diagnostic and comparison sources. Individual URLs, evidence grades, limitations and negative language searches in report.
 
 HU: A gyártói/forgalmazói tükrök nem független második források. A külső fotók, egyedi azonosítók és nyers firmware nem kerültek publikálásra.
+
+## HW-012 — Analog circuits, repair forums and fault models
+
+[HW-012](research/HW-012/D3313-HW-012-analytical-diagnosis.md) S01–S19: Scribd TechNotes S v1.4 (same document as previous mirror), Richtek RT8179A, RTL8111G/GS datasheet, ADI DN78, specific Chinese Xiubxiub and Russian VLab cases, general Badcaps/LeakyMOSFET and Spanish forum, TI buck input/boot/snubber/retry and Murata/TDK capacitor mechanisms. Links, evidence grade and negative Elektrotanya/Badcaps search outcomes in report. No private drawings or original firmware published.

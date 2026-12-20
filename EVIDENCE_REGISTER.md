@@ -1,5 +1,15 @@
 # Evidence register / Bizonyítéknyilvántartás
 
+
+## 2026-12-20 · [HW-021](research/HW-021/D3313-HW-021-BOM.md)
+
+E38 · HW-013 (Maxwell MX-25304) + HW-007, HW-014–020 · OBS / HYP · No new experiment / Új kísérlet nélkül
+
+62 rekord, ebből 57 képi hely vagy csoport és 5 nem lokalizált jelölt. A korábbi hiányzó X01 helyén most ismeretlen donor van. Az új 062 (IN) jobb vége és a középtű között 0,3 Ω, B és a középtű között OL (200 Ω). A négy R45 mérés B felől történt. A tekercsek folytonossága, X01 értéke és a hiba oka nyitott. A lap maradjon áramtalanítva.
+
+62 records, including 57 image locations or groups and 5 unlocated candidates. Previously missing X01 now holds an unidentified donor. New 062 (IN) right to jack center measured 0.3 Ω, B to center OL (200 Ω). All four R45 measurements were relative to B. Winding continuity, X01 value and root cause remain open. Keep unpowered.
+
+
 Baseline 2026-12-19. Values from older records are not fresh measurements. Raw historical photographs, instrument logs, and original SPI binaries were not re-examined during this hardware baseline. The former repository is read-only prior work; its README and source list were fetched from GitHub.
 
 | ID | Evidence and provenance / Adat és forrás | Class / osztály | Interpretation and limitation / értelmezés |

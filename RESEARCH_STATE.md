@@ -1,6 +1,20 @@
 # Research state / Kutatási állapot
 Baseline: 2026-12-19, v0.1.0 (documentary baseline, not a repair release).
 
+## 2026-12-20 — Active state / Aktuális kutatási állapot: HW-007 and HW-008
+
+**Documentary milestone; hardware not repaired.** [HW-007 register](research/HW-007/D3313-HW-007-alkatreszjegyzek.md) provides 61 records (56 photo locations, five unlocalized candidates); [source manifest](research/HW-007/HW-007-SOURCE-MANIFEST.md) states archival limitations. [HW-008](research/HW-008/D3313-HW-008-correlation-research.md) integrates D3313-S TechNotes, AMD family 16h BKDG, Gizmo 2 and PC Engines APU2c comparative schematics, Linux source and community PoE research. [24 candidate edges](research/HW-008/D3313-HW-008-candidate-edges.csv) are not nets.
+
+- Observed SIO: SCH5627-NS; earlier NCT5571D candidate superseded as identification of this observed device.
+- Q1 and Q3 MOSFET markings identified; Q2 candidate. C1 marking 560 µF, 2.5 V excludes being directly across higher normal DC voltages; no assigned net. Inductors have provisional values; their actual rails remain open.
+- X01 donor is visible but neither original identity, circuit role, donor value/rating nor integrity has been established. Historic A/B orientation and resistance reports remain contradictory. **Power-on remains blocked.**
+- The S6 shares the SoC model, but related board documentation does not establish E1 layer stack or copper; independent FT3 reference schematics provide a functional constraint framework only.
+- Next: documentary correlation of exact component marks and PCB photo registration, reference-only comparison, seek exact E1 drawings and authorized underside photographs. No new physical tests. Operational FUTRO units, prior BIOS repository and PET-AI-NEXTGEN untouched.
+
+HU: A 19-i táblázatot változatlan történeti alapállapotként őrizzük meg alább; a fenti bejegyzés az aktuális dokumentációs állapot, különösen a korábbi SIO-jelölt és X01 donor tekintetében. Az E1 konkrét tápágai és belső rétegei továbbra sem igazoltak.
+
+## Historical baseline / Történeti alapállapot — 2026-12-19
+
 ## Active research question / Kutatási kérdés
 
 What prevents the faulty Fujitsu FUTRO S930 D3313-E1 from starting reliably following a sequence of mechanical work, partial firmware recovery and later shutdowns? Which power/control stage first fails under a controlled test?

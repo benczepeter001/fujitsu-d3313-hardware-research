@@ -71,3 +71,27 @@ The D3313-E1 is still not established as reliable, and its electrical fault loca
 Every subsequent experiment must specify the question, context, method, reference ground, identified point, expected value or behavior, actual observation, uncertainty and stop conditions. Missing or unknown components are a gate before energizing. If safe access cannot be achieved, postpone the experiment. Success is reproducible isolation of the first failed stage, not booting at any cost.
 
 **Status: proposed, not executed.** **References:** [measurement protocols](MEASUREMENT_PROTOCOLS.md), [photo protocol](PHOTO_PROTOCOL.md), [experiment template](EXPERIMENT_TEMPLATE.md), [evidence register](../EVIDENCE_REGISTER.md).
+
+## 2026-12-20 — HW-007/HW-008: component register and correlation reconstruction
+
+**Context:** Prior firmware recovery and current power failure are separate phases. Original X01, installed donor value and contradictory historical measurements remain unresolved. **Question:** How far can photographic evidence and AMD/Fujitsu references constrain possible E1 circuits? **Method:** [HW-007 register](../research/HW-007/D3313-HW-007-alkatreszjegyzek.md), 61 records; same-model S6 SoC; 25-sheet Gizmo 2 and 16-sheet APU2c reference drawings; BKDG, GitHub code and multilingual search. **Outcome:** SCH5627-NS marking, Q1/Q3 and C1 explicit evidence; [HW-008](../research/HW-008/D3313-HW-008-correlation-research.md) provides 24 candidate relationships, competing topologies, quantitative sensitivity calculations and exclusion constraints. **Limits:** no complete E1 schematic or stack-up; actual inductance, switch frequency, nets and timings unknown. Negative Chinese/Russian/Spanish and GitHub search outcomes recorded. **Decision:** no energization; first resolve documentary markings and X01 identity. **Evidence:** HW-008 R01–R14, E19–E24. Working FUTRO units and PET-AI-NEXTGEN untouched.
+
+## 2026-12-20 — HW-009–011: virtual reconstruction and OEM archive
+
+**Context:** X01 value and role unresolved. **Method:** [HW-009](../research/HW-009/D3313-HW-009-virtual-reconstruction.md) six photo landmarks and held-out target, 44 inductor and 14 MOSFET scenarios; [HW-010](../research/HW-010/D3313-HW-010-constraint-reconstruction.md) ideal buck/capacitor models and published PRISM/other reconstruction methods; [HW-011](../research/HW-011/D3313-HW-011-oem-archive-research.md) official Kontron/Fujitsu records, multilingual and GitHub search. **Outcome:** 7.66 px X01 holdout residual, Kontron S6 PDN dated 2020-08-14, E1x vendor document metadata and independent third-party E1 diagnostic. **Limits:** no E1 netlist, layer image or verified original X01 value; indexed archive link did not yield verified file content. **Decision:** preserve evidence graph and conditional models; focus on archive records. No powering, soldering or working-unit investigation. **Evidence:** E25–E31.
+
+## 2026-12-20 — HW-012 differential diagnosis
+
+[HW-012](../research/HW-012/D3313-HW-012-analytical-diagnosis.md) synthesizes parts register, 24 candidate relationships, photo registration, OEM and overseas repair analogues. 671 conditional model rows, four anchors PASS, 11 role/fault hypotheses. X01 input bypass leads conditionally if historic A/B represents actual VIN/GND; no proof of original short, exact cap value or E1 net. Donor/secondary damage and downstream protection distinguished. Contradictory resistance reports kept separate. No hardware experiment.
+
+
+## 2026-12-20 · [HW-021](../research/HW-021/D3313-HW-021-BOM.md)
+
+62 records, including 57 image locations or groups and 5 unlocated candidates. Previously missing X01 now holds an unidentified donor. New 062 (IN) right to jack center measured 0.3 Ω, B to center OL (200 Ω). All four R45 measurements were relative to B. Winding continuity, X01 value and root cause remain open. Keep unpowered.
+
+
+
+## [2026-12-20 · HW-023](../research/HW-023/D3313-HW-023.md)
+
+HW-023 · Historical A/B maps near X01. A bypass spur differs from a shared feed. Neither pad damage nor a failed device is established.
+

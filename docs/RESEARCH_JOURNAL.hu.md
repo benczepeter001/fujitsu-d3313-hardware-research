@@ -71,3 +71,27 @@ A hibás D3313-E1 most nem tekinthető üzembiztos gépnek, és az elektromos hi
 A fotók alapján megtervezett mérés minden esetben tartalmazza a körülményeket, a célzott kérdést, a mérési módot, a biztonságos GND-t, az elvárt eredményt és a megállási feltételt. Az új kísérletek csak a hiányzó alkatrész tisztázása után haladhatnak tovább. Ha valamelyik pont csak veszélyesen hozzáférhető, elhalasztjuk. A siker kritériuma a hiba első sérült szakaszának reprodukálható lokalizálása, nem a mindenáron történő bekapcsolás.
 
 **Állapot: tervezett, még nem végrehajtott.** **Forrás:** [mérési protokoll](MEASUREMENT_PROTOCOLS.md), [fotóprotokoll](PHOTO_PROTOCOL.md), [kísérleti sablon](EXPERIMENT_TEMPLATE.md), [bizonyítékregiszter](../EVIDENCE_REGISTER.md).
+
+## 2026-12-20 — HW-007/HW-008: alkatrészjegyzék és korrelációs rekonstrukció
+
+**Előzmény:** A hibás E1 példány korábbi firmware-helyreállítása nem azonos a jelenlegi tápellátási hibával. Az X01 hely eredeti alkatrésze, a donor értéke és a történeti ellentmondások nem tisztázottak. **Kérdés:** a fotóalapú adatbázis és az AMD/Fujitsu referenciaanyagok mennyire szűkítik a lehetséges kapcsolásokat? **Módszer:** [HW-007 alkatrészjegyzék](../research/HW-007/D3313-HW-007-alkatreszjegyzek.md) 61 rekordja, az S6 közös SoC-modellje, 25 lapos Gizmo 2 és 16 lapos APU2c referencia, BKDG, GitHub kód és többnyelvű keresés. **Eredmény:** SCH5627-NS felirat, Q1/Q3 és C1 további explicit bizonyítékként; [HW-008](../research/HW-008/D3313-HW-008-correlation-research.md) 24 jelölt kapcsolatot, alternatív topológiákat, mennyiségi érzékenységi számításokat és kizárási feltételeket ad. **Korlát:** az E1-ről nem találtunk teljes rajzot vagy belső rétegrendet; nem ismert tényleges induktivitás, kapcsolási frekvencia, hálózat, sorrend. Kínai/orosz/spanyol és GitHub keresés negatív eredményei is naplózva. **Döntés:** semmilyen táp alá helyezés nem engedhető; először a dokumentáció, a feliratok és az X01 azonosítása. **Forrás:** HW-008 R01–R14; E19–E24. Működő FUTRO és PET-AI-NEXTGEN érintetlen.
+
+## 2026-12-20 — HW-009–011: virtuális rekonstrukció és gyártói archívum
+
+**Előzmény:** az X01 funkciója és értéke ismeretlen. **Módszer:** [HW-009](../research/HW-009/D3313-HW-009-virtual-reconstruction.md) hat fotóazonos pont és külön ellenőrző pont; 44 induktor- és 14 MOSFET-számítás; [HW-010](../research/HW-010/D3313-HW-010-constraint-reconstruction.md) idealizált konverter és kapacitív modellek, PRISM és más rekonstrukciós tanulmányok; [HW-011](../research/HW-011/D3313-HW-011-oem-archive-research.md) hivatalos Kontron és Fujitsu források, orosz, kínai, spanyol, német és GitHub keresés. **Eredmény:** X01 helyazonosság 7,66 px ellenőrző maradékhibával; a Kontron S6 EOL dokumentuma 2020-08-14, E1x gyártói rekordok és harmadik fél E1 diagnosztikai dokumentuma. **Korlát:** nincs E1 netlist, belső rétegkép vagy biztos X01 alkatrészazonosítás; a Kontron archív PDF helye indexelt, tartalma nem letöltéssel igazolt. **Döntés:** bizonyítékgráf, feltételes számítások és célzott archív kutatás; táp alá helyezés, forrasztás, működő FUTRO teszt tilos. **Bizonyíték:** E25–E31.
+
+## 2026-12-20 — HW-012: differenciáldiagnózis
+
+[HW-012](../research/HW-012/D3313-HW-012-analytical-diagnosis.md) a 61 alkatrészrekord/24 jelölt kapcsolat, fotókorreláció, gyártói és külföldi javítási esetek szintézise. 671 feltételes számítás, négy anchor PASS és 11 külön szerep/hiba jelölt. A bemeneti MLCC csak akkor első szerepjelölt, ha az archív A/B az X01-re és a VIN/GND-re igazolható. A 100 Ω és 0,01–0,02 Ω/OL közötti eltérést nem egyesítjük; eredeti zárlat nem bizonyított. A donor és másodlagos sérülés, downstream védelem külön hipotézis. Nincs konkrét csereérték, fizikai mérés vagy beavatkozás.
+
+
+## 2026-12-20 · [HW-021](../research/HW-021/D3313-HW-021-BOM.md)
+
+62 rekord, ebből 57 képi hely vagy csoport és 5 nem lokalizált jelölt. A korábbi hiányzó X01 helyén most ismeretlen donor van. Az új 062 (IN) jobb vége és a középtű között 0,3 Ω, B és a középtű között OL (200 Ω). A négy R45 mérés B felől történt. A tekercsek folytonossága, X01 értéke és a hiba oka nyitott. A lap maradjon áramtalanítva.
+
+
+
+## [2026-12-20 · HW-023](../research/HW-023/D3313-HW-023.md)
+
+HW-023 · A régi A/B hely az X01 környezetébe esik. Az oldalág és a közös tápút hibája eltérő. A padkárosodás és a hibás alkatrész nem igazolt.
+

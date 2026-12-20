@@ -55,3 +55,15 @@ HU: A donor értéke, eredeti X01 alkatrész és táphálózata továbbra is nyi
 | E29 | [HW-011](research/HW-011/D3313-HW-011-oem-archive-research.md), K01–K05 Kontron acquisition, EOL PDN, archive metadata | OEM / INDEX | S4/S6 only; E1 transfer not proven; archive file not retrieved |
 | E30 | HW-011 K06–K10 Fujitsu E1x index, system datasheet, Spanish spare catalogue | OEM / DISTRIBUTOR | E100 service part, not electrical BOM |
 | E31 | HW-011 K11 independent 2026 E1 system diagnostic and K12 family wiki | SECONDARY / OBS | Third-party inventory only; PCIe link specific to system, NCT claim not validated on E1 |
+
+## HW-012
+
+| ID | Evidence / Forrás | Class | Limitation |
+|---|---|---|---|
+| E32 | [HW-012](research/HW-012/D3313-HW-012-analytical-diagnosis.md) S01, Scribd TechNotes S v1.4 and drive power connector | OEM-origin mirror | Same S-series document; no E1 transfer |
+| E33 | HW-012 S05–S08 Chinese/Russian case reports | SECONDARY / anecdote | Other boards, no confirmed common root cause |
+| E34 | HW-012 S02–S04, S12–S19 datasheet and model equations | OEM / METHOD | Functional analogues only; not E1 wiring |
+| E35 | 671 scenario rows and 4 numerical anchors | MODEL | Conditional, no physical validation |
+| E36 | 11 role/fault hypotheses matrix | HYP/OPEN | No statistical probabilities; no X01 value, net or fault proof |
+| E37 | Badcaps/Elektrotanya and Spanish forum searches | NEGATIVE/SECONDARY | Index limited, cannot infer absence of source |
+

@@ -83,3 +83,9 @@ Every subsequent experiment must specify the question, context, method, referenc
 ## 2026-12-20 — HW-012 differential diagnosis
 
 [HW-012](../research/HW-012/D3313-HW-012-analytical-diagnosis.md) synthesizes parts register, 24 candidate relationships, photo registration, OEM and overseas repair analogues. 671 conditional model rows, four anchors PASS, 11 role/fault hypotheses. X01 input bypass leads conditionally if historic A/B represents actual VIN/GND; no proof of original short, exact cap value or E1 net. Donor/secondary damage and downstream protection distinguished. Contradictory resistance reports kept separate. No hardware experiment.
+
+
+## 2026-12-20 · [HW-021](../research/HW-021/D3313-HW-021-BOM.md)
+
+62 records, including 57 image locations or groups and 5 unlocated candidates. Previously missing X01 now holds an unidentified donor. New 062 (IN) right to jack center measured 0.3 Ω, B to center OL (200 Ω). All four R45 measurements were relative to B. Winding continuity, X01 value and root cause remain open. Keep unpowered.
+

@@ -30,3 +30,16 @@ English README: 60a20f3b44a69ec3f23126fad1d8364ab68bdacc; Hungarian README: fb14
 ## Correction policy
 
 The 19 December initial diagnostic summary omitted the 5 November direct historical report; the current baseline integrates it without overwriting the older chronology. The earlier conclusion that the 19 V source was wholly “fine” is narrowed to the reported point during the reported interval. Likewise, a successful start after part removal does not identify a faulty capacitor. Full repair is not established.
+
+## 2026-12-20 append-only evidence / Új bizonyítéki bejegyzések
+
+| ID | Evidence and provenance / Adat és forrás | Class / osztály | Interpretation and limitation / értelmezés |
+|---|---|---|---|
+| E19 | [HW-007](research/HW-007/D3313-HW-007-alkatreszjegyzek.md), 61 numbered records, including SCH5627-NS marking | OBS/DOCUMENTED-PRIOR | 56 photo locations, five unlocalized candidates; not 61 distinct identified parts. NCT5571D rejected as identity of 002. |
+| E20 | HW-007 Q1 BSC0902NSI, Q3 BSZ065N03LS marks; C1 560 µF 2.5 V mark; Q2 conditional | OBS + part datasheets | Ratings are not measured; no connection between C1 and X01 established. |
+| E21 | D3313-S TechNotes p38, S6 CPU model; AMD BKDG 52740 §2.5; HW-008 R02/R05 | RELATED / OEM-SoC | 12 V intermediate only S design; VDD/VDDNB functional domains, no E1 trace. Six-layer S documentation not E1 stack-up. |
+| E22 | Gizmo 2 Rev D sheets 4–5,22–25 and PC Engines APU2c rev 2C sheets 14–16, HW-008 R03/R04 | RELATED, manufacturer design drawings | Independent comparative power-domain and dependency references, different boards/SoC variants. No copying pins or timing. |
+| E23 | Linux SCH5627 source and Krysio PoE community evidence, HW-008 R07/R08 | SOFTWARE/SECONDARY | SCH5627 channel labels not E1 wiring; PoE 19 V report from unspecified variant, no authorized powering. |
+| E24 | [HW-008](research/HW-008/D3313-HW-008-correlation-research.md), calculation and 24 candidate edges | INFERRED/OPEN | Alternative converter models; assumed frequencies; no confirmed electrical endpoints. |
+
+HU: A donor értéke, eredeti X01 alkatrész és táphálózata továbbra is nyitott. A 19-i és novemberi méréseket nem minősítettük újra méréssé. Fizikai beavatkozás nem történt.

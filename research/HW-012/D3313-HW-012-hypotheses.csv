@@ -1,0 +1,12 @@
+axis,id,candidate,priority,support,discriminator,limitation
+role,H1,Input bypass MLCC,high,Photo and historical A/B if mapped,Confirmed X01 endpoints VIN and ground,Unknown bank and effective capacitance
+role,H2,Output decoupling,medium,C1 and R45 cluster,Confirmed low-voltage output and ground,Neighbor does not imply shared net
+role,H3,Bootstrap,medium,FET proximity and MLCC-like shape,Confirmed BOOT and SW endpoints,Controller unknown
+role,H4,RC snubber,lower,Switching group and passives,Confirmed series R path to SW and ground,Unknown swing and parasitics
+role,H5,Other passive,lower,Two-terminal morphology not specific,Confirmed actual marking or material and endpoints,No exact dimensions
+fault,F1,Mechanical MLCC or pad/via/PCB damage,high,Service temporal association and mounting-hole location,Original part condition and actual pad damage,No proved causality
+fault,F2,Donor mismatch or disturbed pad,high,Unqualified donor,Verified original versus donor electrical specs and connections,Secondary fault distinct from original
+fault,F3,Input FET/protection/adapter fault,medium,Multi-fault analogues and no-load adapter only,Contemporaneous verified upstream/downstream chain,Historical DMM values not same state
+fault,F4,Downstream overload or VRM protection/retry,medium,Historical repeated noise with upstream DC,Verified topology and timing,No actual E1 waveform
+fault,F5,Standby/EN/PGOOD/reset chain,medium,USB alone not full power state,Verified controller and state,No physical EN pin mapping
+fault,F6,SoC/thermal/firmware,open,Prior thermal symptoms and firmware history,Verified independent power/reset/thermal evidence,Earlier boot not current proof

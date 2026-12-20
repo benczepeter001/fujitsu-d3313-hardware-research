@@ -1,0 +1,15 @@
+Vin_V,Vout_V,duty,assumed_I_A,VGS_V,Pcond_A_big_LS_W,Pcond_B_big_HS_W,B_minus_A_W,scope
+19,12,0.631579,3,4.5,0.061153,0.049547,-0.011605,conduction_only_no_ripple_25C_hypothetical
+19,12,0.631579,10,4.5,0.679474,0.550526,-0.128947,conduction_only_no_ripple_25C_hypothetical
+12,5,0.416667,3,4.5,0.051675,0.059025,0.007350,conduction_only_no_ripple_25C_hypothetical
+12,5,0.416667,10,4.5,0.574167,0.655833,0.081667,conduction_only_no_ripple_25C_hypothetical
+19,5,0.263158,3,4.5,0.044905,0.065795,0.020889,conduction_only_no_ripple_25C_hypothetical
+19,5,0.263158,10,4.5,0.498947,0.731053,0.232105,conduction_only_no_ripple_25C_hypothetical
+12,3.3,0.275000,3,4.5,0.045427,0.065273,0.019845,conduction_only_no_ripple_25C_hypothetical
+12,3.3,0.275000,10,4.5,0.504750,0.725250,0.220500,conduction_only_no_ripple_25C_hypothetical
+12,1,0.083333,3,4.5,0.036975,0.073725,0.036750,conduction_only_no_ripple_25C_hypothetical
+12,1,0.083333,10,4.5,0.410833,0.819167,0.408333,conduction_only_no_ripple_25C_hypothetical
+19,1,0.052632,3,4.5,0.035621,0.075079,0.039458,conduction_only_no_ripple_25C_hypothetical
+19,1,0.052632,10,4.5,0.395789,0.834211,0.438421,conduction_only_no_ripple_25C_hypothetical
+5,1.5,0.300000,3,4.5,0.046530,0.064170,0.017640,conduction_only_no_ripple_25C_hypothetical
+5,1.5,0.300000,10,4.5,0.517000,0.713000,0.196000,conduction_only_no_ripple_25C_hypothetical

@@ -89,3 +89,9 @@ Every subsequent experiment must specify the question, context, method, referenc
 
 62 records, including 57 image locations or groups and 5 unlocated candidates. Previously missing X01 now holds an unidentified donor. New 062 (IN) right to jack center measured 0.3 Ω, B to center OL (200 Ω). All four R45 measurements were relative to B. Winding continuity, X01 value and root cause remain open. Keep unpowered.
 
+
+
+## [2026-12-20 · HW-023](../research/HW-023/D3313-HW-023.md)
+
+HW-023 · Historical A/B maps near X01. A bypass spur differs from a shared feed. Neither pad damage nor a failed device is established.
+

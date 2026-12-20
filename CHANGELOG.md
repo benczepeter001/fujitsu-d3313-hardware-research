@@ -18,3 +18,10 @@ Magyarul: létrejött a dokumentált kutatási kiindulási pont. Az alaplap ninc
 - Appended evidence E19–E24, revised active research state and paired journal entries. No exact E1 schematic, layer stack or rail netlist verified; X01 and donor remain unresolved. No hardware experiments.
 
 HU: A dokumentáció bővült, javítás nem történt. A feltételezett kapcsolatok elkülönítve, a forráskorlátok megőrizve.
+
+## 0.3.0 — 2026-12-20 — HW-009–011
+
+- HW-009: photographic holdout X01 match, 58 model cases in CSV, reproducibility code and evidence report.
+- HW-010: mathematical bounds and source-verified optical reconstruction methodology; no software execution or physical model validation.
+- HW-011: manufacturer successor, archive clues, 2020 lifecycle notification, E1 support records, independent GitHub diagnostics and multilingual search.
+- E25–E31, state, source index and both journals updated. No E1 netlist or repair validation. HU: új dokumentált bizonyítékok és korlátok; nincs fizikai beavatkozás.

@@ -24,3 +24,11 @@ Prior searches included English, German, Polish, Russian and Chinese terms, with
 ## Magyar forráskritika
 
 A gyártói E-változat dokumentációja elsőbbséget élvez. Egy S4/S6 dokumentum nem igazolja az E1 áramköri topológiáját. A fórumbejegyzés nem bizonyít típushibát. Az eredeti személyes méréseket külön jelöltük a korábbi asszisztensi összefoglalóktól. A régi BIOS-projekt változatlan, és a régi eredmények linkelve vannak, nem univerzális javítási utasításként átvéve.
+
+## HW-009–011 source extension (2026-12-20)
+
+- [HW-009](research/HW-009/D3313-HW-009-virtual-reconstruction.md) G01–03 and F01–11: full-resolution reference-photo URLs and hashes, Infineon/Eaton/TI/Microchip/TDK datasheets and pinned software references. Comparator is not independent identical circuitry.
+- [HW-010](research/HW-010/D3313-HW-010-constraint-reconstruction.md) R10-01–06: [PRISM paper](https://doi.org/10.1016/j.softx.2026.102959), [pinned code](https://github.com/KamMalinski/PRISM/commit/9189c87), [vision pipeline](https://doi.org/10.3390/electronics15143125), [USENIX](https://www.usenix.org/conference/woot17/workshop-program/presentation/kleber), [IEEE X-ray](https://ieeexplore.ieee.org/document/7820117), [PCBRE](https://github.com/pcbre/pcbre). Methods, not E1 net evidence.
+- [HW-011](research/HW-011/D3313-HW-011-oem-archive-research.md) K01–14: OEM Kontron acquisition and S-series PDN, Kontron archived documentation pointer, E1x Fujitsu support indexes, S930 datasheet, Spanish E100 catalogue, independent S930 system diagnostic and comparison sources. Individual URLs, evidence grades, limitations and negative language searches in report.
+
+HU: A gyártói/forgalmazói tükrök nem független második források. A külső fotók, egyedi azonosítók és nyers firmware nem kerültek publikálásra.
